@@ -1,0 +1,5 @@
+# Tuned TensorRT-LLM preset "t1" for an 8 GB card next to the Windows desktop.
+enable_chunked_prefill: true        # needed for prompts longer than max_num_tokens (8192)
+max_batch_size: 64                  # buffers sized for 64 requests, not the default 2048
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75    # leave room for activations; 0.9 spills into shared memory

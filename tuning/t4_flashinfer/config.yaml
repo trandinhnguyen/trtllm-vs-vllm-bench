@@ -1,0 +1,6 @@
+# t4: t1 + FlashInfer attention backend instead of TRTLLM (compare with t1)
+enable_chunked_prefill: true
+max_batch_size: 64
+attn_backend: FLASHINFER
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75

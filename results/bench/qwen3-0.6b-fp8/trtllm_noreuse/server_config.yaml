@@ -1,0 +1,6 @@
+# t1 with KV block reuse (prefix caching) off: control run for the shared-prefix scenario.
+enable_chunked_prefill: true
+max_batch_size: 64
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75
+  enable_block_reuse: false

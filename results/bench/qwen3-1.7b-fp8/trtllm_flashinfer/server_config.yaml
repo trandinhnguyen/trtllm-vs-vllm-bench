@@ -1,0 +1,6 @@
+# t1 with the FlashInfer attention backend instead of TRT-LLM's own (follow-up on long-context decode).
+enable_chunked_prefill: true
+max_batch_size: 64
+attn_backend: FLASHINFER
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75

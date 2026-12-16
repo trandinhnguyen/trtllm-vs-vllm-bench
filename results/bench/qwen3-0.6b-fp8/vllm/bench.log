@@ -1,0 +1,1078 @@
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.09 (build 453215200)
+PyTorch Version 2.14.0a0+b2c75dd
+Container image Copyright (c) 2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c16_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0217 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   2%|▏         | 1/64 [00:08<09:25,  8.98s/it]Benchmarking:   5%|▍         | 3/64 [00:09<02:27,  2.42s/it]Benchmarking:   6%|▋         | 4/64 [00:09<01:38,  1.63s/it]Benchmarking:  11%|█         | 7/64 [00:09<00:40,  1.42it/s]Benchmarking:  12%|█▎        | 8/64 [00:10<00:37,  1.48it/s]Benchmarking:  14%|█▍        | 9/64 [00:10<00:32,  1.71it/s]Benchmarking:  17%|█▋        | 11/64 [00:10<00:19,  2.69it/s]Benchmarking:  19%|█▉        | 12/64 [00:10<00:16,  3.20it/s]Benchmarking:  20%|██        | 13/64 [00:10<00:14,  3.52it/s]Benchmarking:  23%|██▎       | 15/64 [00:11<00:09,  5.00it/s]Benchmarking:  27%|██▋       | 17/64 [00:18<01:13,  1.56s/it]Benchmarking:  28%|██▊       | 18/64 [00:19<01:04,  1.40s/it]Benchmarking:  30%|██▉       | 19/64 [00:19<00:50,  1.12s/it]Benchmarking:  31%|███▏      | 20/64 [00:20<00:39,  1.11it/s]Benchmarking:  34%|███▍      | 22/64 [00:20<00:25,  1.64it/s]Benchmarking:  38%|███▊      | 24/64 [00:20<00:17,  2.28it/s]Benchmarking:  41%|████      | 26/64 [00:21<00:12,  2.96it/s]Benchmarking:  42%|████▏     | 27/64 [00:21<00:13,  2.81it/s]Benchmarking:  45%|████▌     | 29/64 [00:21<00:08,  3.96it/s]Benchmarking:  47%|████▋     | 30/64 [00:21<00:08,  4.02it/s]Benchmarking:  48%|████▊     | 31/64 [00:21<00:07,  4.45it/s]Benchmarking:  50%|█████     | 32/64 [00:22<00:06,  4.67it/s]Benchmarking:  52%|█████▏    | 33/64 [00:29<01:01,  1.97s/it]Benchmarking:  53%|█████▎    | 34/64 [00:29<00:44,  1.48s/it]Benchmarking:  55%|█████▍    | 35/64 [00:29<00:34,  1.17s/it]Benchmarking:  56%|█████▋    | 36/64 [00:30<00:27,  1.01it/s]Benchmarking:  58%|█████▊    | 37/64 [00:30<00:21,  1.24it/s]Benchmarking:  61%|██████    | 39/64 [00:30<00:12,  2.07it/s]Benchmarking:  62%|██████▎   | 40/64 [00:31<00:10,  2.29it/s]Benchmarking:  64%|██████▍   | 41/64 [00:31<00:08,  2.74it/s]Benchmarking:  66%|██████▌   | 42/64 [00:31<00:06,  3.17it/s]Benchmarking:  67%|██████▋   | 43/64 [00:31<00:06,  3.24it/s]Benchmarking:  69%|██████▉   | 44/64 [00:31<00:05,  3.69it/s]Benchmarking:  70%|███████   | 45/64 [00:32<00:05,  3.29it/s]Benchmarking:  73%|███████▎  | 47/64 [00:32<00:04,  4.08it/s]Benchmarking:  77%|███████▋  | 49/64 [00:39<00:21,  1.41s/it]Benchmarking:  78%|███████▊  | 50/64 [00:39<00:16,  1.18s/it]Benchmarking:  80%|███████▉  | 51/64 [00:39<00:12,  1.07it/s]Benchmarking:  81%|████████▏ | 52/64 [00:39<00:09,  1.23it/s]Benchmarking:  84%|████████▍ | 54/64 [00:40<00:06,  1.48it/s]Benchmarking:  88%|████████▊ | 56/64 [00:41<00:03,  2.16it/s]Benchmarking:  91%|█████████ | 58/64 [00:41<00:02,  2.96it/s]Benchmarking:  92%|█████████▏| 59/64 [00:41<00:01,  3.24it/s]Benchmarking:  94%|█████████▍| 60/64 [00:41<00:01,  3.50it/s]Benchmarking:  97%|█████████▋| 62/64 [00:42<00:00,  3.70it/s]Benchmarking: 100%|██████████| 64/64 [00:42<00:00,  5.15it/s]Benchmarking: 100%|██████████| 64/64 [00:42<00:00,  1.51it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  42.39     
+Total input tokens:                      65564     
+Total generated tokens:                  66219     
+Request throughput (req/s):              1.51      
+Output token throughput (tok/s):         1562.15   
+Total Token throughput (tok/s):          3108.85   
+User throughput (tok/s):                 101.03    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          120.95    
+Median TTFT (ms):                        57.03     
+Std Dev TTFT (ms):                       122.62    
+P50 TTFT (ms):                           57.03     
+P90 TTFT (ms):                           410.86    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          9.80      
+Median TPOT (ms):                        9.92      
+Std Dev TPOT (ms):                       0.29      
+P50 TPOT (ms):                           9.92      
+P90 TPOT (ms):                           10.05     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           9.80      
+Median ITL (ms):                         9.57      
+Std Dev ITL (ms):                        3.18      
+P50 ITL (ms):                            9.57      
+P90 ITL (ms):                            10.62     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          10248.96  
+Median E2EL (ms):                        10351.25  
+Std Dev E2EL (ms):                       653.65    
+P50 E2EL (ms):                           10351.25  
+P90 E2EL (ms):                           11073.88  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c16_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0220 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   2%|▏         | 1/64 [00:09<09:40,  9.21s/it]Benchmarking:   5%|▍         | 3/64 [00:09<02:33,  2.51s/it]Benchmarking:   6%|▋         | 4/64 [00:09<01:40,  1.68s/it]Benchmarking:   8%|▊         | 5/64 [00:09<01:09,  1.17s/it]Benchmarking:  11%|█         | 7/64 [00:10<00:38,  1.47it/s]Benchmarking:  12%|█▎        | 8/64 [00:10<00:31,  1.80it/s]Benchmarking:  16%|█▌        | 10/64 [00:10<00:19,  2.76it/s]Benchmarking:  17%|█▋        | 11/64 [00:10<00:16,  3.26it/s]Benchmarking:  19%|█▉        | 12/64 [00:10<00:13,  3.75it/s]Benchmarking:  20%|██        | 13/64 [00:10<00:12,  4.01it/s]Benchmarking:  23%|██▎       | 15/64 [00:11<00:10,  4.75it/s]Benchmarking:  27%|██▋       | 17/64 [00:19<01:16,  1.63s/it]Benchmarking:  28%|██▊       | 18/64 [00:19<01:00,  1.31s/it]Benchmarking:  31%|███▏      | 20/64 [00:19<00:39,  1.12it/s]Benchmarking:  33%|███▎      | 21/64 [00:20<00:32,  1.31it/s]Benchmarking:  34%|███▍      | 22/64 [00:20<00:26,  1.59it/s]Benchmarking:  38%|███▊      | 24/64 [00:20<00:19,  2.08it/s]Benchmarking:  41%|████      | 26/64 [00:20<00:12,  3.05it/s]Benchmarking:  42%|████▏     | 27/64 [00:21<00:11,  3.22it/s]Benchmarking:  44%|████▍     | 28/64 [00:21<00:13,  2.69it/s]Benchmarking:  48%|████▊     | 31/64 [00:21<00:07,  4.65it/s]Benchmarking:  50%|█████     | 32/64 [00:22<00:07,  4.06it/s]Benchmarking:  52%|█████▏    | 33/64 [00:28<00:48,  1.58s/it]Benchmarking:  53%|█████▎    | 34/64 [00:29<00:45,  1.51s/it]Benchmarking:  55%|█████▍    | 35/64 [00:30<00:34,  1.20s/it]Benchmarking:  56%|█████▋    | 36/64 [00:30<00:25,  1.09it/s]Benchmarking:  58%|█████▊    | 37/64 [00:30<00:20,  1.32it/s]Benchmarking:  59%|█████▉    | 38/64 [00:30<00:15,  1.71it/s]Benchmarking:  61%|██████    | 39/64 [00:31<00:12,  2.01it/s]Benchmarking:  64%|██████▍   | 41/64 [00:31<00:07,  3.02it/s]Benchmarking:  67%|██████▋   | 43/64 [00:31<00:04,  4.51it/s]Benchmarking:  69%|██████▉   | 44/64 [00:32<00:06,  3.01it/s]Benchmarking:  72%|███████▏  | 46/64 [00:32<00:05,  3.08it/s]Benchmarking:  75%|███████▌  | 48/64 [00:33<00:05,  2.91it/s]Benchmarking:  77%|███████▋  | 49/64 [00:38<00:18,  1.23s/it]Benchmarking:  78%|███████▊  | 50/64 [00:40<00:18,  1.35s/it]Benchmarking:  80%|███████▉  | 51/64 [00:40<00:13,  1.06s/it]Benchmarking:  83%|████████▎ | 53/64 [00:40<00:07,  1.44it/s]Benchmarking:  84%|████████▍ | 54/64 [00:40<00:05,  1.68it/s]Benchmarking:  91%|█████████ | 58/64 [00:41<00:01,  3.45it/s]Benchmarking:  92%|█████████▏| 59/64 [00:41<00:01,  3.80it/s]Benchmarking:  94%|█████████▍| 60/64 [00:41<00:01,  3.43it/s]Benchmarking:  95%|█████████▌| 61/64 [00:41<00:00,  3.59it/s]Benchmarking:  97%|█████████▋| 62/64 [00:42<00:00,  3.61it/s]Benchmarking:  98%|█████████▊| 63/64 [00:42<00:00,  3.98it/s]Benchmarking: 100%|██████████| 64/64 [00:42<00:00,  3.94it/s]Benchmarking: 100%|██████████| 64/64 [00:42<00:00,  1.50it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  42.53     
+Total input tokens:                      65864     
+Total generated tokens:                  65816     
+Request throughput (req/s):              1.50      
+Output token throughput (tok/s):         1547.52   
+Total Token throughput (tok/s):          3096.18   
+User throughput (tok/s):                 100.55    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          119.25    
+Median TTFT (ms):                        58.02     
+Std Dev TTFT (ms):                       118.37    
+P50 TTFT (ms):                           58.02     
+P90 TTFT (ms):                           358.69    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          9.85      
+Median TPOT (ms):                        9.91      
+Std Dev TPOT (ms):                       0.34      
+P50 TPOT (ms):                           9.91      
+P90 TPOT (ms):                           10.18     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           9.85      
+Median ITL (ms):                         9.62      
+Std Dev ITL (ms):                        3.19      
+P50 ITL (ms):                            9.62      
+P90 ITL (ms):                            10.67     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          10243.05  
+Median E2EL (ms):                        10309.34  
+Std Dev E2EL (ms):                       734.39    
+P50 E2EL (ms):                           10309.34  
+P90 E2EL (ms):                           11220.41  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c16_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0219 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   2%|▏         | 1/64 [00:09<09:41,  9.23s/it]Benchmarking:   3%|▎         | 2/64 [00:09<04:07,  3.99s/it]Benchmarking:   5%|▍         | 3/64 [00:09<02:19,  2.29s/it]Benchmarking:   8%|▊         | 5/64 [00:10<01:01,  1.05s/it]Benchmarking:   9%|▉         | 6/64 [00:10<00:45,  1.27it/s]Benchmarking:  16%|█▌        | 10/64 [00:10<00:17,  3.08it/s]Benchmarking:  19%|█▉        | 12/64 [00:10<00:15,  3.29it/s]Benchmarking:  22%|██▏       | 14/64 [00:10<00:11,  4.28it/s]Benchmarking:  25%|██▌       | 16/64 [00:11<00:11,  4.17it/s]Benchmarking:  27%|██▋       | 17/64 [00:19<01:13,  1.56s/it]Benchmarking:  28%|██▊       | 18/64 [00:19<00:59,  1.30s/it]Benchmarking:  30%|██▉       | 19/64 [00:19<00:50,  1.12s/it]Benchmarking:  31%|███▏      | 20/64 [00:20<00:40,  1.09it/s]Benchmarking:  34%|███▍      | 22/64 [00:20<00:24,  1.70it/s]Benchmarking:  36%|███▌      | 23/64 [00:20<00:20,  2.03it/s]Benchmarking:  38%|███▊      | 24/64 [00:20<00:16,  2.41it/s]Benchmarking:  39%|███▉      | 25/64 [00:20<00:13,  2.88it/s]Benchmarking:  42%|████▏     | 27/64 [00:21<00:08,  4.18it/s]Benchmarking:  47%|████▋     | 30/64 [00:21<00:06,  5.37it/s]Benchmarking:  48%|████▊     | 31/64 [00:21<00:05,  5.77it/s]Benchmarking:  50%|█████     | 32/64 [00:21<00:05,  5.79it/s]Benchmarking:  52%|█████▏    | 33/64 [00:29<01:00,  1.97s/it]Benchmarking:  55%|█████▍    | 35/64 [00:30<00:37,  1.28s/it]Benchmarking:  56%|█████▋    | 36/64 [00:30<00:28,  1.02s/it]Benchmarking:  59%|█████▉    | 38/64 [00:30<00:17,  1.50it/s]Benchmarking:  61%|██████    | 39/64 [00:30<00:13,  1.79it/s]Benchmarking:  64%|██████▍   | 41/64 [00:30<00:08,  2.57it/s]Benchmarking:  66%|██████▌   | 42/64 [00:31<00:07,  2.84it/s]Benchmarking:  69%|██████▉   | 44/64 [00:31<00:05,  3.69it/s]Benchmarking:  70%|███████   | 45/64 [00:31<00:04,  3.91it/s]Benchmarking:  72%|███████▏  | 46/64 [00:32<00:05,  3.40it/s]Benchmarking:  73%|███████▎  | 47/64 [00:32<00:04,  3.44it/s]Benchmarking:  75%|███████▌  | 48/64 [00:32<00:04,  3.78it/s]Benchmarking:  77%|███████▋  | 49/64 [00:39<00:31,  2.08s/it]Benchmarking:  78%|███████▊  | 50/64 [00:39<00:22,  1.59s/it]Benchmarking:  80%|███████▉  | 51/64 [00:39<00:15,  1.19s/it]Benchmarking:  83%|████████▎ | 53/64 [00:40<00:09,  1.22it/s]Benchmarking:  86%|████████▌ | 55/64 [00:40<00:04,  1.89it/s]Benchmarking:  88%|████████▊ | 56/64 [00:41<00:03,  2.12it/s]Benchmarking:  91%|█████████ | 58/64 [00:41<00:01,  3.22it/s]Benchmarking:  94%|█████████▍| 60/64 [00:41<00:00,  4.58it/s]Benchmarking:  97%|█████████▋| 62/64 [00:41<00:00,  5.77it/s]Benchmarking: 100%|██████████| 64/64 [00:41<00:00,  5.98it/s]Benchmarking: 100%|██████████| 64/64 [00:41<00:00,  1.53it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  41.78     
+Total input tokens:                      65652     
+Total generated tokens:                  65512     
+Request throughput (req/s):              1.53      
+Output token throughput (tok/s):         1567.94   
+Total Token throughput (tok/s):          3139.23   
+User throughput (tok/s):                 100.34    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          123.92    
+Median TTFT (ms):                        58.43     
+Std Dev TTFT (ms):                       127.69    
+P50 TTFT (ms):                           58.43     
+P90 TTFT (ms):                           429.23    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          9.86      
+Median TPOT (ms):                        9.87      
+Std Dev TPOT (ms):                       0.24      
+P50 TPOT (ms):                           9.87      
+P90 TPOT (ms):                           10.14     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           9.86      
+Median ITL (ms):                         9.57      
+Std Dev ITL (ms):                        3.43      
+P50 ITL (ms):                            9.57      
+P90 ITL (ms):                            10.77     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          10210.02  
+Median E2EL (ms):                        10176.77  
+Std Dev E2EL (ms):                       641.28    
+P50 E2EL (ms):                           10176.77  
+P90 E2EL (ms):                           11010.34  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c32_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0437 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Benchmarking:   1%|          | 1/128 [00:15<32:53, 15.54s/it]Benchmarking:   2%|▏         | 3/128 [00:16<08:45,  4.20s/it]Benchmarking:   5%|▌         | 7/128 [00:16<02:45,  1.37s/it]Benchmarking:   8%|▊         | 10/128 [00:16<01:37,  1.21it/s]Benchmarking:   9%|▉         | 12/128 [00:16<01:15,  1.55it/s]Benchmarking:  11%|█         | 14/128 [00:17<00:56,  2.01it/s]Benchmarking:  13%|█▎        | 17/128 [00:17<00:37,  2.94it/s]Benchmarking:  16%|█▋        | 21/128 [00:17<00:22,  4.75it/s]Benchmarking:  18%|█▊        | 23/128 [00:18<00:27,  3.80it/s]Benchmarking:  20%|██        | 26/128 [00:18<00:19,  5.28it/s]Benchmarking:  22%|██▏       | 28/128 [00:18<00:18,  5.30it/s]Benchmarking:  23%|██▎       | 30/128 [00:19<00:18,  5.38it/s]Benchmarking:  25%|██▌       | 32/128 [00:19<00:16,  5.73it/s]Benchmarking:  26%|██▌       | 33/128 [00:31<03:12,  2.03s/it]Benchmarking:  27%|██▋       | 34/128 [00:31<02:43,  1.73s/it]Benchmarking:  28%|██▊       | 36/128 [00:32<01:59,  1.29s/it]Benchmarking:  29%|██▉       | 37/128 [00:32<01:41,  1.12s/it]Benchmarking:  30%|██▉       | 38/128 [00:33<01:25,  1.06it/s]Benchmarking:  30%|███       | 39/128 [00:33<01:08,  1.30it/s]Benchmarking:  32%|███▏      | 41/128 [00:33<00:43,  1.98it/s]Benchmarking:  34%|███▎      | 43/128 [00:33<00:29,  2.92it/s]Benchmarking:  35%|███▌      | 45/128 [00:34<00:22,  3.68it/s]Benchmarking:  38%|███▊      | 48/128 [00:34<00:15,  5.24it/s]Benchmarking:  40%|███▉      | 51/128 [00:34<00:10,  7.44it/s]Benchmarking:  41%|████▏     | 53/128 [00:34<00:10,  6.82it/s]Benchmarking:  43%|████▎     | 55/128 [00:35<00:11,  6.34it/s]Benchmarking:  44%|████▍     | 56/128 [00:35<00:13,  5.47it/s]Benchmarking:  45%|████▍     | 57/128 [00:35<00:14,  4.98it/s]Benchmarking:  45%|████▌     | 58/128 [00:36<00:13,  5.04it/s]Benchmarking:  47%|████▋     | 60/128 [00:36<00:13,  4.89it/s]Benchmarking:  48%|████▊     | 61/128 [00:36<00:14,  4.57it/s]Benchmarking:  48%|████▊     | 62/128 [00:37<00:18,  3.64it/s]Benchmarking:  49%|████▉     | 63/128 [00:37<00:21,  2.98it/s]Benchmarking:  50%|█████     | 64/128 [00:38<00:20,  3.15it/s]Benchmarking:  51%|█████     | 65/128 [00:49<03:27,  3.30s/it]Benchmarking:  52%|█████▏    | 66/128 [00:49<02:31,  2.44s/it]Benchmarking:  52%|█████▏    | 67/128 [00:50<01:57,  1.93s/it]Benchmarking:  55%|█████▌    | 71/128 [00:50<00:45,  1.25it/s]Benchmarking:  56%|█████▋    | 72/128 [00:51<00:41,  1.34it/s]Benchmarking:  57%|█████▋    | 73/128 [00:51<00:37,  1.48it/s]Benchmarking:  58%|█████▊    | 74/128 [00:51<00:32,  1.66it/s]Benchmarking:  59%|█████▊    | 75/128 [00:52<00:26,  1.98it/s]Benchmarking:  60%|██████    | 77/128 [00:52<00:16,  3.00it/s]Benchmarking:  62%|██████▏   | 79/128 [00:52<00:12,  4.00it/s]Benchmarking:  62%|██████▎   | 80/128 [00:52<00:12,  3.71it/s]Benchmarking:  64%|██████▍   | 82/128 [00:52<00:09,  4.78it/s]Benchmarking:  66%|██████▋   | 85/128 [00:53<00:05,  7.54it/s]Benchmarking:  68%|██████▊   | 87/128 [00:53<00:06,  6.83it/s]Benchmarking:  70%|██████▉   | 89/128 [00:53<00:06,  6.30it/s]Benchmarking:  71%|███████   | 91/128 [00:54<00:05,  7.30it/s]Benchmarking:  72%|███████▏  | 92/128 [00:54<00:04,  7.27it/s]Benchmarking:  73%|███████▎  | 93/128 [00:54<00:06,  5.37it/s]Benchmarking:  73%|███████▎  | 94/128 [00:54<00:06,  5.48it/s]Benchmarking:  75%|███████▌  | 96/128 [00:55<00:07,  4.34it/s]Benchmarking:  76%|███████▌  | 97/128 [01:05<01:16,  2.47s/it]Benchmarking:  77%|███████▋  | 98/128 [01:05<00:57,  1.92s/it]Benchmarking:  77%|███████▋  | 99/128 [01:06<00:48,  1.67s/it]Benchmarking:  78%|███████▊  | 100/128 [01:07<00:36,  1.30s/it]Benchmarking:  79%|███████▉  | 101/128 [01:07<00:27,  1.03s/it]Benchmarking:  80%|███████▉  | 102/128 [01:08<00:25,  1.03it/s]Benchmarking:  80%|████████  | 103/128 [01:08<00:18,  1.38it/s]Benchmarking:  82%|████████▏ | 105/128 [01:08<00:10,  2.16it/s]Benchmarking:  83%|████████▎ | 106/128 [01:08<00:08,  2.45it/s]Benchmarking:  84%|████████▍ | 108/128 [01:09<00:05,  3.39it/s]Benchmarking:  86%|████████▌ | 110/128 [01:09<00:03,  4.57it/s]Benchmarking:  87%|████████▋ | 111/128 [01:09<00:03,  4.41it/s]Benchmarking:  88%|████████▊ | 113/128 [01:09<00:02,  5.69it/s]Benchmarking:  91%|█████████ | 116/128 [01:10<00:01,  8.38it/s]Benchmarking:  92%|█████████▏| 118/128 [01:10<00:01,  9.06it/s]Benchmarking:  94%|█████████▍| 120/128 [01:10<00:00,  8.21it/s]Benchmarking:  98%|█████████▊| 125/128 [01:10<00:00, 13.01it/s]Benchmarking:  99%|█████████▉| 127/128 [01:10<00:00, 12.38it/s]Benchmarking: 100%|██████████| 128/128 [01:10<00:00,  1.80it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  70.93     
+Total input tokens:                      131783    
+Total generated tokens:                  132142    
+Request throughput (req/s):              1.80      
+Output token throughput (tok/s):         1862.87   
+Total Token throughput (tok/s):          3720.67   
+User throughput (tok/s):                 59.61     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          217.75    
+Median TTFT (ms):                        95.35     
+Std Dev TTFT (ms):                       254.80    
+P50 TTFT (ms):                           95.35     
+P90 TTFT (ms):                           703.08    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          16.59     
+Median TPOT (ms):                        16.69     
+Std Dev TPOT (ms):                       0.50      
+P50 TPOT (ms):                           16.69     
+P90 TPOT (ms):                           17.12     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           16.60     
+Median ITL (ms):                         16.05     
+Std Dev ITL (ms):                        5.75      
+P50 ITL (ms):                            16.05     
+P90 ITL (ms):                            18.19     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          17334.49  
+Median E2EL (ms):                        17354.60  
+Std Dev E2EL (ms):                       1135.29   
+P50 E2EL (ms):                           17354.60  
+P90 E2EL (ms):                           18802.69  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c32_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0469 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:15<33:00, 15.59s/it]Benchmarking:   4%|▍         | 5/128 [00:15<04:52,  2.38s/it]Benchmarking:   5%|▌         | 7/128 [00:16<03:12,  1.59s/it]Benchmarking:   7%|▋         | 9/128 [00:16<02:10,  1.10s/it]Benchmarking:   8%|▊         | 10/128 [00:17<01:48,  1.09it/s]Benchmarking:   9%|▊         | 11/128 [00:17<01:27,  1.34it/s]Benchmarking:  10%|█         | 13/128 [00:17<00:56,  2.03it/s]Benchmarking:  11%|█         | 14/128 [00:17<00:49,  2.32it/s]Benchmarking:  12%|█▎        | 16/128 [00:17<00:32,  3.42it/s]Benchmarking:  13%|█▎        | 17/128 [00:17<00:30,  3.63it/s]Benchmarking:  14%|█▍        | 18/128 [00:18<00:28,  3.80it/s]Benchmarking:  16%|█▋        | 21/128 [00:18<00:16,  6.40it/s]Benchmarking:  18%|█▊        | 23/128 [00:18<00:16,  6.49it/s]Benchmarking:  19%|█▉        | 24/128 [00:18<00:15,  6.93it/s]Benchmarking:  20%|█▉        | 25/128 [00:18<00:16,  6.35it/s]Benchmarking:  20%|██        | 26/128 [00:19<00:15,  6.62it/s]Benchmarking:  22%|██▏       | 28/128 [00:19<00:13,  7.35it/s]Benchmarking:  23%|██▎       | 29/128 [00:19<00:12,  7.65it/s]Benchmarking:  24%|██▍       | 31/128 [00:19<00:11,  8.35it/s]Benchmarking:  26%|██▌       | 33/128 [00:31<03:31,  2.22s/it]Benchmarking:  27%|██▋       | 34/128 [00:31<02:53,  1.84s/it]Benchmarking:  27%|██▋       | 35/128 [00:32<02:33,  1.66s/it]Benchmarking:  28%|██▊       | 36/128 [00:33<01:58,  1.29s/it]Benchmarking:  29%|██▉       | 37/128 [00:33<01:32,  1.01s/it]Benchmarking:  30%|██▉       | 38/128 [00:33<01:10,  1.27it/s]Benchmarking:  30%|███       | 39/128 [00:33<00:57,  1.54it/s]Benchmarking:  33%|███▎      | 42/128 [00:34<00:30,  2.83it/s]Benchmarking:  34%|███▎      | 43/128 [00:34<00:26,  3.17it/s]Benchmarking:  35%|███▌      | 45/128 [00:34<00:19,  4.30it/s]Benchmarking:  36%|███▌      | 46/128 [00:34<00:19,  4.20it/s]Benchmarking:  37%|███▋      | 47/128 [00:34<00:18,  4.47it/s]Benchmarking:  38%|███▊      | 49/128 [00:35<00:12,  6.18it/s]Benchmarking:  40%|███▉      | 51/128 [00:35<00:09,  8.17it/s]Benchmarking:  41%|████▏     | 53/128 [00:35<00:07,  9.98it/s]Benchmarking:  43%|████▎     | 55/128 [00:35<00:06, 11.74it/s]Benchmarking:  45%|████▍     | 57/128 [00:36<00:14,  4.98it/s]Benchmarking:  46%|████▌     | 59/128 [00:36<00:15,  4.48it/s]Benchmarking:  48%|████▊     | 61/128 [00:36<00:11,  5.81it/s]Benchmarking:  49%|████▉     | 63/128 [00:37<00:12,  5.13it/s]Benchmarking:  50%|█████     | 64/128 [00:38<00:19,  3.22it/s]Benchmarking:  51%|█████     | 65/128 [00:48<02:32,  2.42s/it]Benchmarking:  52%|█████▏    | 66/128 [00:49<02:00,  1.95s/it]Benchmarking:  53%|█████▎    | 68/128 [00:49<01:16,  1.27s/it]Benchmarking:  54%|█████▍    | 69/128 [00:50<01:05,  1.12s/it]Benchmarking:  55%|█████▍    | 70/128 [00:50<00:51,  1.13it/s]Benchmarking:  55%|█████▌    | 71/128 [00:50<00:42,  1.33it/s]Benchmarking:  56%|█████▋    | 72/128 [00:51<00:44,  1.26it/s]Benchmarking:  57%|█████▋    | 73/128 [00:51<00:33,  1.64it/s]Benchmarking:  59%|█████▊    | 75/128 [00:51<00:20,  2.60it/s]Benchmarking:  61%|██████    | 78/128 [00:52<00:11,  4.21it/s]Benchmarking:  62%|██████▏   | 79/128 [00:52<00:10,  4.64it/s]Benchmarking:  62%|██████▎   | 80/128 [00:52<00:10,  4.66it/s]Benchmarking:  65%|██████▍   | 83/128 [00:52<00:06,  6.57it/s]Benchmarking:  66%|██████▌   | 84/128 [00:52<00:06,  6.68it/s]Benchmarking:  66%|██████▋   | 85/128 [00:53<00:06,  6.97it/s]Benchmarking:  68%|██████▊   | 87/128 [00:53<00:04,  8.88it/s]Benchmarking:  70%|██████▉   | 89/128 [00:53<00:06,  5.93it/s]Benchmarking:  71%|███████   | 91/128 [00:54<00:05,  6.18it/s]Benchmarking:  72%|███████▏  | 92/128 [00:54<00:07,  4.84it/s]Benchmarking:  73%|███████▎  | 93/128 [00:55<00:10,  3.38it/s]Benchmarking:  73%|███████▎  | 94/128 [00:55<00:08,  3.81it/s]Benchmarking:  74%|███████▍  | 95/128 [00:55<00:07,  4.45it/s]Benchmarking:  75%|███████▌  | 96/128 [00:56<00:12,  2.54it/s]Benchmarking:  76%|███████▌  | 97/128 [01:05<01:30,  2.91s/it]Benchmarking:  77%|███████▋  | 98/128 [01:06<01:07,  2.23s/it]Benchmarking:  78%|███████▊  | 100/128 [01:07<00:42,  1.51s/it]Benchmarking:  80%|███████▉  | 102/128 [01:07<00:25,  1.00it/s]Benchmarking:  81%|████████▏ | 104/128 [01:08<00:17,  1.40it/s]Benchmarking:  83%|████████▎ | 106/128 [01:08<00:10,  2.02it/s]Benchmarking:  84%|████████▎ | 107/128 [01:08<00:10,  2.09it/s]Benchmarking:  84%|████████▍ | 108/128 [01:08<00:08,  2.47it/s]Benchmarking:  85%|████████▌ | 109/128 [01:09<00:06,  2.84it/s]Benchmarking:  88%|████████▊ | 112/128 [01:09<00:03,  4.53it/s]Benchmarking:  89%|████████▉ | 114/128 [01:09<00:02,  5.65it/s]Benchmarking:  90%|████████▉ | 115/128 [01:09<00:02,  6.13it/s]Benchmarking:  91%|█████████▏| 117/128 [01:09<00:01,  6.62it/s]Benchmarking:  94%|█████████▍| 120/128 [01:10<00:00,  9.29it/s]Benchmarking:  95%|█████████▌| 122/128 [01:10<00:00,  8.53it/s]Benchmarking:  97%|█████████▋| 124/128 [01:10<00:00,  7.76it/s]Benchmarking:  99%|█████████▉| 127/128 [01:10<00:00, 10.48it/s]Benchmarking: 100%|██████████| 128/128 [01:10<00:00,  1.80it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  70.96     
+Total input tokens:                      131680    
+Total generated tokens:                  131939    
+Request throughput (req/s):              1.80      
+Output token throughput (tok/s):         1859.38   
+Total Token throughput (tok/s):          3715.10   
+User throughput (tok/s):                 59.75     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          200.04    
+Median TTFT (ms):                        82.20     
+Std Dev TTFT (ms):                       234.71    
+P50 TTFT (ms):                           82.20     
+P90 TTFT (ms):                           659.77    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          16.58     
+Median TPOT (ms):                        16.75     
+Std Dev TPOT (ms):                       0.56      
+P50 TPOT (ms):                           16.75     
+P90 TPOT (ms):                           17.07     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           16.58     
+Median ITL (ms):                         16.10     
+Std Dev ITL (ms):                        5.77      
+P50 ITL (ms):                            16.10     
+P90 ITL (ms):                            18.15     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          17277.41  
+Median E2EL (ms):                        17246.27  
+Std Dev E2EL (ms):                       1202.92   
+P50 E2EL (ms):                           17246.27  
+P90 E2EL (ms):                           18947.73  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl1024_osl1024_c32_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=1024, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0403 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:15<32:43, 15.46s/it]Benchmarking:   2%|▏         | 2/128 [00:15<13:49,  6.58s/it]Benchmarking:   2%|▏         | 3/128 [00:16<07:42,  3.70s/it]Benchmarking:   4%|▍         | 5/128 [00:16<03:23,  1.66s/it]Benchmarking:   6%|▋         | 8/128 [00:16<01:42,  1.17it/s]Benchmarking:   7%|▋         | 9/128 [00:17<01:27,  1.36it/s]Benchmarking:   9%|▉         | 12/128 [00:17<00:47,  2.44it/s]Benchmarking:  11%|█         | 14/128 [00:17<00:38,  2.95it/s]Benchmarking:  13%|█▎        | 17/128 [00:17<00:25,  4.44it/s]Benchmarking:  15%|█▍        | 19/128 [00:17<00:20,  5.22it/s]Benchmarking:  16%|█▋        | 21/128 [00:18<00:17,  6.17it/s]Benchmarking:  19%|█▉        | 24/128 [00:18<00:13,  7.94it/s]Benchmarking:  20%|██        | 26/128 [00:18<00:17,  5.98it/s]Benchmarking:  22%|██▏       | 28/128 [00:19<00:14,  6.75it/s]Benchmarking:  24%|██▍       | 31/128 [00:19<00:11,  8.23it/s]Benchmarking:  25%|██▌       | 32/128 [00:30<00:11,  8.23it/s]Benchmarking:  26%|██▌       | 33/128 [00:31<02:38,  1.67s/it]Benchmarking:  27%|██▋       | 35/128 [00:31<01:58,  1.28s/it]Benchmarking:  28%|██▊       | 36/128 [00:32<01:45,  1.15s/it]Benchmarking:  30%|██▉       | 38/128 [00:33<01:19,  1.13it/s]Benchmarking:  31%|███▏      | 40/128 [00:33<00:58,  1.51it/s]Benchmarking:  32%|███▏      | 41/128 [00:33<00:50,  1.72it/s]Benchmarking:  33%|███▎      | 42/128 [00:33<00:43,  1.99it/s]Benchmarking:  34%|███▎      | 43/128 [00:34<00:37,  2.29it/s]Benchmarking:  35%|███▌      | 45/128 [00:34<00:27,  2.98it/s]Benchmarking:  37%|███▋      | 47/128 [00:34<00:20,  3.99it/s]Benchmarking:  38%|███▊      | 49/128 [00:34<00:17,  4.64it/s]Benchmarking:  39%|███▉      | 50/128 [00:35<00:16,  4.84it/s]Benchmarking:  41%|████      | 52/128 [00:35<00:12,  5.88it/s]Benchmarking:  41%|████▏     | 53/128 [00:35<00:17,  4.22it/s]Benchmarking:  43%|████▎     | 55/128 [00:35<00:12,  5.82it/s]Benchmarking:  45%|████▌     | 58/128 [00:36<00:10,  6.81it/s]Benchmarking:  47%|████▋     | 60/128 [00:36<00:12,  5.58it/s]Benchmarking:  48%|████▊     | 61/128 [00:36<00:12,  5.47it/s]Benchmarking:  48%|████▊     | 62/128 [00:37<00:12,  5.41it/s]Benchmarking:  49%|████▉     | 63/128 [00:37<00:11,  5.66it/s]Benchmarking:  51%|█████     | 65/128 [00:47<02:12,  2.11s/it]Benchmarking:  52%|█████▏    | 66/128 [00:47<01:47,  1.73s/it]Benchmarking:  52%|█████▏    | 67/128 [00:48<01:32,  1.52s/it]Benchmarking:  53%|█████▎    | 68/128 [00:49<01:14,  1.23s/it]Benchmarking:  54%|█████▍    | 69/128 [00:49<00:56,  1.04it/s]Benchmarking:  55%|█████▍    | 70/128 [00:50<00:52,  1.10it/s]Benchmarking:  55%|█████▌    | 71/128 [00:50<00:39,  1.45it/s]Benchmarking:  56%|█████▋    | 72/128 [00:50<00:30,  1.86it/s]Benchmarking:  58%|█████▊    | 74/128 [00:50<00:19,  2.78it/s]Benchmarking:  59%|█████▊    | 75/128 [00:51<00:25,  2.10it/s]Benchmarking:  60%|██████    | 77/128 [00:51<00:15,  3.24it/s]Benchmarking:  62%|██████▏   | 79/128 [00:51<00:11,  4.35it/s]Benchmarking:  62%|██████▎   | 80/128 [00:52<00:10,  4.58it/s]Benchmarking:  63%|██████▎   | 81/128 [00:52<00:10,  4.43it/s]Benchmarking:  65%|██████▍   | 83/128 [00:52<00:08,  5.53it/s]Benchmarking:  66%|██████▋   | 85/128 [00:52<00:06,  6.76it/s]Benchmarking:  67%|██████▋   | 86/128 [00:52<00:05,  7.22it/s]Benchmarking:  68%|██████▊   | 87/128 [00:52<00:05,  7.10it/s]Benchmarking:  69%|██████▉   | 88/128 [00:53<00:13,  3.06it/s]Benchmarking:  70%|███████   | 90/128 [00:53<00:08,  4.62it/s]Benchmarking:  72%|███████▏  | 92/128 [00:54<00:06,  5.97it/s]Benchmarking:  73%|███████▎  | 94/128 [00:54<00:06,  5.52it/s]Benchmarking:  74%|███████▍  | 95/128 [00:54<00:06,  4.84it/s]Benchmarking:  75%|███████▌  | 96/128 [00:55<00:06,  5.17it/s]Benchmarking:  76%|███████▌  | 97/128 [01:06<01:27,  2.84s/it]Benchmarking:  77%|███████▋  | 98/128 [01:06<01:04,  2.14s/it]Benchmarking:  78%|███████▊  | 100/128 [01:06<00:36,  1.30s/it]Benchmarking:  79%|███████▉  | 101/128 [01:07<00:29,  1.09s/it]Benchmarking:  80%|███████▉  | 102/128 [01:07<00:22,  1.18it/s]Benchmarking:  80%|████████  | 103/128 [01:07<00:16,  1.50it/s]Benchmarking:  82%|████████▏ | 105/128 [01:07<00:09,  2.32it/s]Benchmarking:  84%|████████▍ | 108/128 [01:07<00:05,  3.96it/s]Benchmarking:  86%|████████▌ | 110/128 [01:08<00:04,  3.99it/s]Benchmarking:  88%|████████▊ | 112/128 [01:08<00:03,  5.15it/s]Benchmarking:  89%|████████▉ | 114/128 [01:08<00:02,  6.20it/s]Benchmarking:  91%|█████████ | 116/128 [01:08<00:01,  7.25it/s]Benchmarking:  92%|█████████▏| 118/128 [01:09<00:01,  5.37it/s]Benchmarking:  93%|█████████▎| 119/128 [01:09<00:01,  5.46it/s]Benchmarking:  94%|█████████▍| 120/128 [01:09<00:01,  5.65it/s]Benchmarking:  95%|█████████▌| 122/128 [01:09<00:00,  6.54it/s]Benchmarking:  97%|█████████▋| 124/128 [01:10<00:00,  5.74it/s]Benchmarking: 100%|██████████| 128/128 [01:10<00:00,  8.75it/s]Benchmarking: 100%|██████████| 128/128 [01:10<00:00,  1.82it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  70.49     
+Total input tokens:                      131164    
+Total generated tokens:                  131202    
+Request throughput (req/s):              1.82      
+Output token throughput (tok/s):         1861.31   
+Total Token throughput (tok/s):          3722.07   
+User throughput (tok/s):                 59.97     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          199.64    
+Median TTFT (ms):                        80.59     
+Std Dev TTFT (ms):                       237.81    
+P50 TTFT (ms):                           80.59     
+P90 TTFT (ms):                           665.45    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          16.52     
+Median TPOT (ms):                        16.68     
+Std Dev TPOT (ms):                       0.61      
+P50 TPOT (ms):                           16.68     
+P90 TPOT (ms):                           16.96     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           16.52     
+Median ITL (ms):                         16.02     
+Std Dev ITL (ms):                        5.78      
+P50 ITL (ms):                            16.02     
+P90 ITL (ms):                            18.09     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          17118.06  
+Median E2EL (ms):                        16980.80  
+Std Dev E2EL (ms):                       1144.78   
+P50 E2EL (ms):                           16980.80  
+P90 E2EL (ms):                           18819.28  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c16_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0115 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Benchmarking:   2%|▏         | 1/64 [00:03<03:26,  3.28s/it]Benchmarking:   8%|▊         | 5/64 [00:03<00:30,  1.93it/s]Benchmarking:  12%|█▎        | 8/64 [00:03<00:17,  3.29it/s]Benchmarking:  16%|█▌        | 10/64 [00:03<00:12,  4.38it/s]Benchmarking:  19%|█▉        | 12/64 [00:03<00:09,  5.66it/s]Benchmarking:  23%|██▎       | 15/64 [00:04<00:06,  7.87it/s]Benchmarking:  27%|██▋       | 17/64 [00:06<00:21,  2.15it/s]Benchmarking:  30%|██▉       | 19/64 [00:06<00:16,  2.79it/s]Benchmarking:  33%|███▎      | 21/64 [00:07<00:11,  3.61it/s]Benchmarking:  36%|███▌      | 23/64 [00:07<00:08,  4.56it/s]Benchmarking:  42%|████▏     | 27/64 [00:07<00:05,  7.18it/s]Benchmarking:  48%|████▊     | 31/64 [00:07<00:03,  9.56it/s]Benchmarking:  52%|█████▏    | 33/64 [00:10<00:11,  2.70it/s]Benchmarking:  55%|█████▍    | 35/64 [00:10<00:08,  3.25it/s]Benchmarking:  58%|█████▊    | 37/64 [00:10<00:06,  3.88it/s]Benchmarking:  61%|██████    | 39/64 [00:10<00:05,  4.58it/s]Benchmarking:  64%|██████▍   | 41/64 [00:10<00:03,  5.78it/s]Benchmarking:  67%|██████▋   | 43/64 [00:11<00:03,  6.81it/s]Benchmarking:  70%|███████   | 45/64 [00:11<00:02,  8.02it/s]Benchmarking:  73%|███████▎  | 47/64 [00:11<00:01,  9.58it/s]Benchmarking:  77%|███████▋  | 49/64 [00:13<00:06,  2.24it/s]Benchmarking:  81%|████████▏ | 52/64 [00:14<00:03,  3.38it/s]Benchmarking:  84%|████████▍ | 54/64 [00:14<00:02,  4.30it/s]Benchmarking:  89%|████████▉ | 57/64 [00:14<00:01,  5.64it/s]Benchmarking:  92%|█████████▏| 59/64 [00:14<00:00,  6.43it/s]Benchmarking:  95%|█████████▌| 61/64 [00:14<00:00,  7.37it/s]Benchmarking:  98%|█████████▊| 63/64 [00:14<00:00,  8.92it/s]Benchmarking: 100%|██████████| 64/64 [00:14<00:00,  4.28it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  14.95     
+Total input tokens:                      32918     
+Total generated tokens:                  32523     
+Request throughput (req/s):              4.28      
+Output token throughput (tok/s):         2174.81   
+Total Token throughput (tok/s):          4376.03   
+User throughput (tok/s):                 140.91    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          79.58     
+Median TTFT (ms):                        38.79     
+Std Dev TTFT (ms):                       74.82     
+P50 TTFT (ms):                           38.79     
+P90 TTFT (ms):                           214.18    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          6.96      
+Median TPOT (ms):                        7.02      
+Std Dev TPOT (ms):                       0.21      
+P50 TPOT (ms):                           7.02      
+P90 TPOT (ms):                           7.16      
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           6.96      
+Median ITL (ms):                         6.71      
+Std Dev ITL (ms):                        1.88      
+P50 ITL (ms):                            6.71      
+P90 ITL (ms):                            7.37      
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          3609.84   
+Median E2EL (ms):                        3588.61   
+Std Dev E2EL (ms):                       243.82    
+P50 E2EL (ms):                           3588.61   
+P90 E2EL (ms):                           3936.80   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c16_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0123 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Benchmarking:   2%|▏         | 1/64 [00:03<03:24,  3.24s/it]Benchmarking:   5%|▍         | 3/64 [00:03<00:54,  1.11it/s]Benchmarking:   8%|▊         | 5/64 [00:03<00:28,  2.07it/s]Benchmarking:  11%|█         | 7/64 [00:03<00:17,  3.24it/s]Benchmarking:  14%|█▍        | 9/64 [00:03<00:11,  4.65it/s]Benchmarking:  17%|█▋        | 11/64 [00:03<00:08,  6.14it/s]Benchmarking:  23%|██▎       | 15/64 [00:04<00:04, 10.34it/s]Benchmarking:  27%|██▋       | 17/64 [00:06<00:20,  2.27it/s]Benchmarking:  30%|██▉       | 19/64 [00:07<00:15,  2.88it/s]Benchmarking:  34%|███▍      | 22/64 [00:07<00:09,  4.33it/s]Benchmarking:  38%|███▊      | 24/64 [00:07<00:07,  5.03it/s]Benchmarking:  44%|████▍     | 28/64 [00:07<00:05,  6.84it/s]Benchmarking:  48%|████▊     | 31/64 [00:07<00:03,  9.01it/s]Benchmarking:  52%|█████▏    | 33/64 [00:10<00:11,  2.79it/s]Benchmarking:  55%|█████▍    | 35/64 [00:10<00:08,  3.23it/s]Benchmarking:  58%|█████▊    | 37/64 [00:10<00:07,  3.67it/s]Benchmarking:  64%|██████▍   | 41/64 [00:10<00:03,  5.86it/s]Benchmarking:  67%|██████▋   | 43/64 [00:11<00:03,  6.34it/s]Benchmarking:  70%|███████   | 45/64 [00:11<00:02,  7.42it/s]Benchmarking:  73%|███████▎  | 47/64 [00:11<00:02,  6.87it/s]Benchmarking:  77%|███████▋  | 49/64 [00:13<00:06,  2.44it/s]Benchmarking:  80%|███████▉  | 51/64 [00:14<00:04,  3.20it/s]Benchmarking:  83%|████████▎ | 53/64 [00:14<00:02,  3.94it/s]Benchmarking:  88%|████████▊ | 56/64 [00:14<00:01,  5.76it/s]Benchmarking:  92%|█████████▏| 59/64 [00:14<00:00,  7.35it/s]Benchmarking:  95%|█████████▌| 61/64 [00:14<00:00,  7.77it/s]Benchmarking: 100%|██████████| 64/64 [00:14<00:00, 10.37it/s]Benchmarking: 100%|██████████| 64/64 [00:14<00:00,  4.29it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  14.92     
+Total input tokens:                      32600     
+Total generated tokens:                  32600     
+Request throughput (req/s):              4.29      
+Output token throughput (tok/s):         2185.47   
+Total Token throughput (tok/s):          4370.95   
+User throughput (tok/s):                 141.51    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          77.70     
+Median TTFT (ms):                        36.17     
+Std Dev TTFT (ms):                       73.09     
+P50 TTFT (ms):                           36.17     
+P90 TTFT (ms):                           209.01    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          6.93      
+Median TPOT (ms):                        6.99      
+Std Dev TPOT (ms):                       0.20      
+P50 TPOT (ms):                           6.99      
+P90 TPOT (ms):                           7.13      
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           6.94      
+Median ITL (ms):                         6.69      
+Std Dev ITL (ms):                        1.81      
+P50 ITL (ms):                            6.69      
+P90 ITL (ms):                            7.34      
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          3605.26   
+Median E2EL (ms):                        3582.32   
+Std Dev E2EL (ms):                       273.02    
+P50 E2EL (ms):                           3582.32   
+P90 E2EL (ms):                           3980.99   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/64 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=16, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=64, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c16_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0115 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 16
+Benchmarking:   2%|▏         | 1/64 [00:03<03:27,  3.29s/it]Benchmarking:   3%|▎         | 2/64 [00:03<01:28,  1.43s/it]Benchmarking:   6%|▋         | 4/64 [00:03<00:33,  1.77it/s]Benchmarking:  11%|█         | 7/64 [00:03<00:14,  3.81it/s]Benchmarking:  14%|█▍        | 9/64 [00:03<00:11,  4.67it/s]Benchmarking:  19%|█▉        | 12/64 [00:04<00:07,  7.17it/s]Benchmarking:  23%|██▎       | 15/64 [00:04<00:04, 10.02it/s]Benchmarking:  28%|██▊       | 18/64 [00:06<00:17,  2.56it/s]Benchmarking:  31%|███▏      | 20/64 [00:07<00:14,  3.12it/s]Benchmarking:  34%|███▍      | 22/64 [00:07<00:10,  3.94it/s]Benchmarking:  39%|███▉      | 25/64 [00:07<00:07,  5.56it/s]Benchmarking:  44%|████▍     | 28/64 [00:07<00:04,  7.50it/s]Benchmarking:  47%|████▋     | 30/64 [00:07<00:03,  8.65it/s]Benchmarking:  50%|█████     | 32/64 [00:07<00:03,  9.17it/s]Benchmarking:  53%|█████▎    | 34/64 [00:10<00:12,  2.44it/s]Benchmarking:  56%|█████▋    | 36/64 [00:10<00:09,  2.82it/s]Benchmarking:  61%|██████    | 39/64 [00:10<00:06,  4.12it/s]Benchmarking:  64%|██████▍   | 41/64 [00:11<00:04,  4.85it/s]Benchmarking:  67%|██████▋   | 43/64 [00:11<00:03,  5.97it/s]Benchmarking:  73%|███████▎  | 47/64 [00:11<00:01,  9.39it/s]Benchmarking:  77%|███████▋  | 49/64 [00:13<00:05,  2.86it/s]Benchmarking:  80%|███████▉  | 51/64 [00:13<00:04,  3.18it/s]Benchmarking:  83%|████████▎ | 53/64 [00:14<00:02,  3.89it/s]Benchmarking:  86%|████████▌ | 55/64 [00:14<00:01,  4.90it/s]Benchmarking:  94%|█████████▍| 60/64 [00:14<00:00,  8.41it/s]Benchmarking:  98%|█████████▊| 63/64 [00:14<00:00,  9.24it/s]Benchmarking: 100%|██████████| 64/64 [00:14<00:00,  4.28it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          64        
+Successful requests:                     64        
+Failed requests:                         0         
+Benchmark duration (s):                  14.96     
+Total input tokens:                      32536     
+Total generated tokens:                  32238     
+Request throughput (req/s):              4.28      
+Output token throughput (tok/s):         2155.66   
+Total Token throughput (tok/s):          4331.25   
+User throughput (tok/s):                 141.18    
+---------------Time to First Token----------------
+Mean TTFT (ms):                          78.38     
+Median TTFT (ms):                        36.17     
+Std Dev TTFT (ms):                       74.03     
+P50 TTFT (ms):                           36.17     
+P90 TTFT (ms):                           212.06    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          6.95      
+Median TPOT (ms):                        7.01      
+Std Dev TPOT (ms):                       0.22      
+P50 TPOT (ms):                           7.01      
+P90 TPOT (ms):                           7.15      
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           6.95      
+Median ITL (ms):                         6.71      
+Std Dev ITL (ms):                        1.90      
+P50 ITL (ms):                            6.71      
+P90 ITL (ms):                            7.36      
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          3573.72   
+Median E2EL (ms):                        3510.40   
+Std Dev E2EL (ms):                       283.24    
+P50 E2EL (ms):                           3510.40   
+P90 E2EL (ms):                           3996.76   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c32_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0259 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:05<11:15,  5.32s/it]Benchmarking:   2%|▏         | 3/128 [00:05<02:57,  1.42s/it]Benchmarking:   5%|▍         | 6/128 [00:05<01:09,  1.75it/s]Benchmarking:   7%|▋         | 9/128 [00:05<00:39,  3.04it/s]Benchmarking:   9%|▊         | 11/128 [00:05<00:29,  3.95it/s]Benchmarking:  11%|█         | 14/128 [00:06<00:19,  5.79it/s]Benchmarking:  12%|█▎        | 16/128 [00:06<00:15,  7.02it/s]Benchmarking:  16%|█▌        | 20/128 [00:06<00:10, 10.41it/s]Benchmarking:  18%|█▊        | 23/128 [00:06<00:08, 11.89it/s]Benchmarking:  20%|█▉        | 25/128 [00:06<00:07, 12.99it/s]Benchmarking:  21%|██        | 27/128 [00:06<00:07, 14.12it/s]Benchmarking:  26%|██▌       | 33/128 [00:10<00:36,  2.61it/s]Benchmarking:  27%|██▋       | 35/128 [00:10<00:30,  3.09it/s]Benchmarking:  29%|██▉       | 37/128 [00:11<00:25,  3.58it/s]Benchmarking:  30%|███       | 39/128 [00:11<00:20,  4.24it/s]Benchmarking:  32%|███▏      | 41/128 [00:11<00:16,  5.21it/s]Benchmarking:  35%|███▌      | 45/128 [00:11<00:10,  8.14it/s]Benchmarking:  38%|███▊      | 48/128 [00:11<00:08,  9.69it/s]Benchmarking:  39%|███▉      | 50/128 [00:11<00:07, 10.84it/s]Benchmarking:  41%|████▏     | 53/128 [00:12<00:05, 12.52it/s]Benchmarking:  43%|████▎     | 55/128 [00:12<00:06, 11.66it/s]Benchmarking:  45%|████▍     | 57/128 [00:12<00:07,  9.81it/s]Benchmarking:  47%|████▋     | 60/128 [00:12<00:05, 11.37it/s]Benchmarking:  49%|████▉     | 63/128 [00:12<00:04, 14.17it/s]Benchmarking:  51%|█████     | 65/128 [00:16<00:30,  2.08it/s]Benchmarking:  52%|█████▏    | 67/128 [00:16<00:24,  2.50it/s]Benchmarking:  54%|█████▍    | 69/128 [00:16<00:18,  3.24it/s]Benchmarking:  55%|█████▌    | 71/128 [00:17<00:14,  3.93it/s]Benchmarking:  58%|█████▊    | 74/128 [00:17<00:09,  5.72it/s]Benchmarking:  59%|█████▉    | 76/128 [00:17<00:07,  6.87it/s]Benchmarking:  61%|██████    | 78/128 [00:17<00:06,  7.95it/s]Benchmarking:  62%|██████▎   | 80/128 [00:17<00:05,  9.15it/s]Benchmarking:  65%|██████▍   | 83/128 [00:17<00:03, 11.60it/s]Benchmarking:  68%|██████▊   | 87/128 [00:17<00:02, 13.76it/s]Benchmarking:  70%|██████▉   | 89/128 [00:18<00:03, 12.57it/s]Benchmarking:  71%|███████   | 91/128 [00:18<00:02, 12.74it/s]Benchmarking:  73%|███████▎  | 93/128 [00:18<00:03,  9.09it/s]Benchmarking:  75%|███████▌  | 96/128 [00:19<00:03,  9.07it/s]Benchmarking:  77%|███████▋  | 98/128 [00:22<00:15,  1.93it/s]Benchmarking:  79%|███████▉  | 101/128 [00:22<00:09,  2.83it/s]Benchmarking:  81%|████████▏ | 104/128 [00:22<00:06,  3.96it/s]Benchmarking:  84%|████████▍ | 108/128 [00:22<00:03,  6.04it/s]Benchmarking:  86%|████████▌ | 110/128 [00:22<00:02,  7.12it/s]Benchmarking:  88%|████████▊ | 113/128 [00:23<00:01,  9.32it/s]Benchmarking:  91%|█████████ | 116/128 [00:23<00:01, 10.98it/s]Benchmarking:  93%|█████████▎| 119/128 [00:23<00:00, 12.62it/s]Benchmarking:  97%|█████████▋| 124/128 [00:23<00:00, 18.03it/s]Benchmarking:  99%|█████████▉| 127/128 [00:23<00:00, 14.77it/s]Benchmarking: 100%|██████████| 128/128 [00:23<00:00,  5.37it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  23.84     
+Total input tokens:                      65441     
+Total generated tokens:                  65324     
+Request throughput (req/s):              5.37      
+Output token throughput (tok/s):         2739.70   
+Total Token throughput (tok/s):          5484.31   
+User throughput (tok/s):                 88.71     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          122.61    
+Median TTFT (ms):                        55.51     
+Std Dev TTFT (ms):                       130.57    
+P50 TTFT (ms):                           55.51     
+P90 TTFT (ms):                           426.20    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          11.08     
+Median TPOT (ms):                        11.20     
+Std Dev TPOT (ms):                       0.43      
+P50 TPOT (ms):                           11.20     
+P90 TPOT (ms):                           11.39     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           11.08     
+Median ITL (ms):                         10.59     
+Std Dev ITL (ms):                        3.96      
+P50 ITL (ms):                            10.59     
+P90 ITL (ms):                            12.03     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          5767.33   
+Median E2EL (ms):                        5756.13   
+Std Dev E2EL (ms):                       464.72    
+P50 E2EL (ms):                           5756.13   
+P90 E2EL (ms):                           6374.17   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c32_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0215 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:05<11:00,  5.20s/it]Benchmarking:   4%|▍         | 5/128 [00:05<01:39,  1.24it/s]Benchmarking:   7%|▋         | 9/128 [00:05<00:45,  2.59it/s]Benchmarking:   9%|▉         | 12/128 [00:05<00:32,  3.58it/s]Benchmarking:  12%|█▎        | 16/128 [00:05<00:19,  5.61it/s]Benchmarking:  15%|█▍        | 19/128 [00:06<00:14,  7.47it/s]Benchmarking:  17%|█▋        | 22/128 [00:06<00:11,  9.26it/s]Benchmarking:  20%|█▉        | 25/128 [00:06<00:08, 11.54it/s]Benchmarking:  22%|██▏       | 28/128 [00:06<00:07, 12.87it/s]Benchmarking:  24%|██▍       | 31/128 [00:06<00:06, 14.75it/s]Benchmarking:  27%|██▋       | 34/128 [00:10<00:45,  2.09it/s]Benchmarking:  28%|██▊       | 36/128 [00:11<00:37,  2.45it/s]Benchmarking:  30%|██▉       | 38/128 [00:11<00:29,  3.10it/s]Benchmarking:  31%|███▏      | 40/128 [00:11<00:22,  3.92it/s]Benchmarking:  34%|███▍      | 44/128 [00:11<00:14,  6.00it/s]Benchmarking:  39%|███▉      | 50/128 [00:11<00:07, 10.28it/s]Benchmarking:  41%|████▏     | 53/128 [00:11<00:06, 12.34it/s]Benchmarking:  44%|████▍     | 56/128 [00:12<00:05, 13.49it/s]Benchmarking:  46%|████▌     | 59/128 [00:12<00:05, 12.39it/s]Benchmarking:  48%|████▊     | 62/128 [00:12<00:04, 13.24it/s]Benchmarking:  50%|█████     | 64/128 [00:12<00:04, 14.18it/s]Benchmarking:  52%|█████▏    | 66/128 [00:16<00:31,  1.96it/s]Benchmarking:  53%|█████▎    | 68/128 [00:17<00:26,  2.24it/s]Benchmarking:  55%|█████▍    | 70/128 [00:17<00:21,  2.70it/s]Benchmarking:  56%|█████▋    | 72/128 [00:17<00:16,  3.43it/s]Benchmarking:  59%|█████▉    | 76/128 [00:17<00:09,  5.21it/s]Benchmarking:  61%|██████    | 78/128 [00:17<00:07,  6.25it/s]Benchmarking:  63%|██████▎   | 81/128 [00:18<00:05,  8.41it/s]Benchmarking:  66%|██████▌   | 84/128 [00:18<00:04, 10.56it/s]Benchmarking:  67%|██████▋   | 86/128 [00:18<00:03, 11.79it/s]Benchmarking:  69%|██████▉   | 88/128 [00:18<00:03, 12.88it/s]Benchmarking:  70%|███████   | 90/128 [00:18<00:03, 12.40it/s]Benchmarking:  73%|███████▎  | 94/128 [00:18<00:02, 13.10it/s]Benchmarking:  75%|███████▌  | 96/128 [00:19<00:03,  9.00it/s]Benchmarking:  77%|███████▋  | 98/128 [00:22<00:15,  1.97it/s]Benchmarking:  77%|███████▋  | 99/128 [00:22<00:13,  2.20it/s]Benchmarking:  79%|███████▉  | 101/128 [00:23<00:09,  2.85it/s]Benchmarking:  80%|███████▉  | 102/128 [00:23<00:08,  3.14it/s]Benchmarking:  82%|████████▏ | 105/128 [00:23<00:04,  4.91it/s]Benchmarking:  84%|████████▎ | 107/128 [00:23<00:03,  6.04it/s]Benchmarking:  86%|████████▌ | 110/128 [00:23<00:02,  8.44it/s]Benchmarking:  90%|████████▉ | 115/128 [00:23<00:00, 13.84it/s]Benchmarking:  92%|█████████▏| 118/128 [00:23<00:00, 15.95it/s]Benchmarking:  95%|█████████▌| 122/128 [00:23<00:00, 20.29it/s]Benchmarking:  98%|█████████▊| 125/128 [00:24<00:00, 20.01it/s]Benchmarking: 100%|██████████| 128/128 [00:24<00:00, 14.60it/s]Benchmarking: 100%|██████████| 128/128 [00:24<00:00,  5.23it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  24.46     
+Total input tokens:                      65200     
+Total generated tokens:                  65341     
+Request throughput (req/s):              5.23      
+Output token throughput (tok/s):         2670.94   
+Total Token throughput (tok/s):          5336.12   
+User throughput (tok/s):                 86.80     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          120.49    
+Median TTFT (ms):                        56.73     
+Std Dev TTFT (ms):                       124.39    
+P50 TTFT (ms):                           56.73     
+P90 TTFT (ms):                           416.73    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          11.33     
+Median TPOT (ms):                        11.27     
+Std Dev TPOT (ms):                       0.56      
+P50 TPOT (ms):                           11.27     
+P90 TPOT (ms):                           12.11     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           11.33     
+Median ITL (ms):                         10.80     
+Std Dev ITL (ms):                        4.15      
+P50 ITL (ms):                            10.80     
+P90 ITL (ms):                            12.89     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          5894.88   
+Median E2EL (ms):                        5877.39   
+Std Dev E2EL (ms):                       459.00    
+P50 E2EL (ms):                           5877.39   
+P90 E2EL (ms):                           6521.77   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c32_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0250 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:05<11:18,  5.34s/it]Benchmarking:   2%|▏         | 2/128 [00:05<04:44,  2.26s/it]Benchmarking:   3%|▎         | 4/128 [00:05<01:49,  1.13it/s]Benchmarking:   5%|▍         | 6/128 [00:05<01:01,  1.99it/s]Benchmarking:   7%|▋         | 9/128 [00:05<00:32,  3.63it/s]Benchmarking:   9%|▉         | 12/128 [00:05<00:20,  5.70it/s]Benchmarking:  11%|█         | 14/128 [00:06<00:16,  6.98it/s]Benchmarking:  12%|█▎        | 16/128 [00:06<00:13,  8.58it/s]Benchmarking:  14%|█▍        | 18/128 [00:06<00:10, 10.17it/s]Benchmarking:  16%|█▋        | 21/128 [00:06<00:08, 12.43it/s]Benchmarking:  19%|█▉        | 24/128 [00:06<00:06, 15.11it/s]Benchmarking:  21%|██        | 27/128 [00:06<00:06, 16.60it/s]Benchmarking:  25%|██▌       | 32/128 [00:06<00:04, 22.69it/s]Benchmarking:  27%|██▋       | 35/128 [00:11<00:39,  2.37it/s]Benchmarking:  29%|██▉       | 37/128 [00:11<00:31,  2.89it/s]Benchmarking:  31%|███▏      | 40/128 [00:11<00:23,  3.71it/s]Benchmarking:  33%|███▎      | 42/128 [00:11<00:19,  4.34it/s]Benchmarking:  36%|███▌      | 46/128 [00:11<00:12,  6.32it/s]Benchmarking:  38%|███▊      | 48/128 [00:12<00:11,  6.95it/s]Benchmarking:  39%|███▉      | 50/128 [00:12<00:11,  6.99it/s]Benchmarking:  42%|████▏     | 54/128 [00:12<00:07, 10.28it/s]Benchmarking:  45%|████▍     | 57/128 [00:12<00:05, 12.20it/s]Benchmarking:  46%|████▌     | 59/128 [00:12<00:05, 13.22it/s]Benchmarking:  48%|████▊     | 62/128 [00:12<00:04, 15.13it/s]Benchmarking:  50%|█████     | 64/128 [00:13<00:04, 14.20it/s]Benchmarking:  52%|█████▏    | 66/128 [00:17<00:34,  1.81it/s]Benchmarking:  53%|█████▎    | 68/128 [00:17<00:25,  2.32it/s]Benchmarking:  55%|█████▍    | 70/128 [00:17<00:20,  2.89it/s]Benchmarking:  56%|█████▋    | 72/128 [00:17<00:15,  3.71it/s]Benchmarking:  58%|█████▊    | 74/128 [00:17<00:12,  4.35it/s]Benchmarking:  59%|█████▉    | 76/128 [00:18<00:09,  5.32it/s]Benchmarking:  61%|██████    | 78/128 [00:18<00:07,  6.40it/s]Benchmarking:  62%|██████▎   | 80/128 [00:18<00:06,  7.14it/s]Benchmarking:  64%|██████▍   | 82/128 [00:18<00:05,  8.70it/s]Benchmarking:  66%|██████▌   | 84/128 [00:18<00:04,  9.27it/s]Benchmarking:  70%|███████   | 90/128 [00:18<00:02, 17.30it/s]Benchmarking:  73%|███████▎  | 93/128 [00:19<00:03, 11.20it/s]Benchmarking:  74%|███████▍  | 95/128 [00:19<00:03, 10.96it/s]Benchmarking:  76%|███████▌  | 97/128 [00:23<00:15,  2.04it/s]Benchmarking:  78%|███████▊  | 100/128 [00:23<00:09,  2.85it/s]Benchmarking:  80%|███████▉  | 102/128 [00:23<00:08,  3.15it/s]Benchmarking:  82%|████████▏ | 105/128 [00:23<00:05,  4.51it/s]Benchmarking:  84%|████████▍ | 108/128 [00:24<00:03,  5.35it/s]Benchmarking:  86%|████████▌ | 110/128 [00:24<00:03,  5.86it/s]Benchmarking:  89%|████████▉ | 114/128 [00:24<00:01,  8.54it/s]Benchmarking:  91%|█████████▏| 117/128 [00:24<00:01, 10.49it/s]Benchmarking:  95%|█████████▌| 122/128 [00:24<00:00, 14.48it/s]Benchmarking:  98%|█████████▊| 126/128 [00:25<00:00, 17.38it/s]Benchmarking: 100%|██████████| 128/128 [00:25<00:00,  5.08it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  25.19     
+Total input tokens:                      64774     
+Total generated tokens:                  65526     
+Request throughput (req/s):              5.08      
+Output token throughput (tok/s):         2601.64   
+Total Token throughput (tok/s):          5173.42   
+User throughput (tok/s):                 84.36     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          131.80    
+Median TTFT (ms):                        59.58     
+Std Dev TTFT (ms):                       141.37    
+P50 TTFT (ms):                           59.58     
+P90 TTFT (ms):                           468.65    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          11.63     
+Median TPOT (ms):                        11.65     
+Std Dev TPOT (ms):                       0.46      
+P50 TPOT (ms):                           11.65     
+P90 TPOT (ms):                           12.21     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           11.64     
+Median ITL (ms):                         11.11     
+Std Dev ITL (ms):                        4.44      
+P50 ITL (ms):                            11.11     
+P90 ITL (ms):                            13.16     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          6077.01   
+Median E2EL (ms):                        6054.56   
+Std Dev E2EL (ms):                       432.11    
+P50 E2EL (ms):                           6054.56   
+P90 E2EL (ms):                           6737.51   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=64, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=256, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c64_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0482 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 64
+Benchmarking:   0%|          | 0/256 [00:00<?, ?it/s]Benchmarking:   0%|          | 1/256 [00:08<35:34,  8.37s/it]Benchmarking:   1%|          | 3/256 [00:08<09:22,  2.22s/it]Benchmarking:   2%|▏         | 6/256 [00:08<03:40,  1.13it/s]Benchmarking:   4%|▎         | 9/256 [00:08<02:00,  2.06it/s]Benchmarking:   5%|▍         | 12/256 [00:08<01:15,  3.21it/s]Benchmarking:   6%|▌         | 15/256 [00:09<00:53,  4.54it/s]Benchmarking:   8%|▊         | 20/256 [00:09<00:30,  7.75it/s]Benchmarking:   9%|▉         | 23/256 [00:09<00:24,  9.44it/s]Benchmarking:  10%|█         | 26/256 [00:09<00:23,  9.99it/s]Benchmarking:  11%|█▏        | 29/256 [00:09<00:20, 10.96it/s]Benchmarking:  12%|█▎        | 32/256 [00:09<00:16, 13.24it/s]Benchmarking:  14%|█▍        | 36/256 [00:10<00:12, 17.20it/s]Benchmarking:  16%|█▌        | 40/256 [00:10<00:11, 18.80it/s]Benchmarking:  18%|█▊        | 46/256 [00:10<00:08, 25.42it/s]Benchmarking:  20%|█▉        | 51/256 [00:10<00:07, 26.77it/s]Benchmarking:  21%|██▏       | 55/256 [00:10<00:08, 23.78it/s]Benchmarking:  23%|██▎       | 58/256 [00:10<00:08, 22.97it/s]Benchmarking:  25%|██▌       | 65/256 [00:17<01:22,  2.33it/s]Benchmarking:  26%|██▌       | 67/256 [00:17<01:11,  2.63it/s]Benchmarking:  27%|██▋       | 69/256 [00:17<01:02,  3.01it/s]Benchmarking:  28%|██▊       | 71/256 [00:17<00:51,  3.62it/s]Benchmarking:  29%|██▊       | 73/256 [00:18<00:42,  4.35it/s]Benchmarking:  30%|██▉       | 76/256 [00:18<00:30,  5.93it/s]Benchmarking:  30%|███       | 78/256 [00:18<00:28,  6.18it/s]Benchmarking:  31%|███▏      | 80/256 [00:18<00:24,  7.32it/s]Benchmarking:  32%|███▏      | 83/256 [00:18<00:17,  9.94it/s]Benchmarking:  33%|███▎      | 85/256 [00:18<00:16, 10.67it/s]Benchmarking:  34%|███▍      | 88/256 [00:18<00:12, 13.72it/s]Benchmarking:  36%|███▌      | 92/256 [00:19<00:09, 16.79it/s]Benchmarking:  38%|███▊      | 98/256 [00:19<00:07, 21.24it/s]Benchmarking:  39%|███▉      | 101/256 [00:19<00:07, 20.22it/s]Benchmarking:  41%|████      | 104/256 [00:19<00:07, 19.98it/s]Benchmarking:  42%|████▏     | 108/256 [00:19<00:07, 20.55it/s]Benchmarking:  43%|████▎     | 111/256 [00:20<00:08, 17.43it/s]Benchmarking:  45%|████▍     | 114/256 [00:20<00:07, 19.15it/s]Benchmarking:  46%|████▌     | 118/256 [00:20<00:08, 16.75it/s]Benchmarking:  48%|████▊     | 123/256 [00:20<00:05, 22.28it/s]Benchmarking:  49%|████▉     | 126/256 [00:20<00:06, 19.30it/s]Benchmarking:  50%|█████     | 129/256 [00:26<01:06,  1.90it/s]Benchmarking:  51%|█████     | 131/256 [00:27<01:00,  2.08it/s]Benchmarking:  52%|█████▏    | 133/256 [00:27<00:48,  2.55it/s]Benchmarking:  53%|█████▎    | 136/256 [00:27<00:35,  3.42it/s]Benchmarking:  55%|█████▍    | 140/256 [00:27<00:23,  5.01it/s]Benchmarking:  55%|█████▌    | 142/256 [00:27<00:19,  5.94it/s]Benchmarking:  57%|█████▋    | 145/256 [00:27<00:14,  7.64it/s]Benchmarking:  58%|█████▊    | 149/256 [00:28<00:10, 10.04it/s]Benchmarking:  59%|█████▉    | 152/256 [00:28<00:09, 10.95it/s]Benchmarking:  60%|██████    | 154/256 [00:28<00:08, 11.90it/s]Benchmarking:  61%|██████▏   | 157/256 [00:28<00:06, 14.15it/s]Benchmarking:  62%|██████▎   | 160/256 [00:28<00:06, 14.68it/s]Benchmarking:  64%|██████▍   | 164/256 [00:28<00:05, 17.47it/s]Benchmarking:  66%|██████▌   | 168/256 [00:28<00:04, 19.88it/s]Benchmarking:  67%|██████▋   | 171/256 [00:29<00:04, 17.27it/s]Benchmarking:  68%|██████▊   | 173/256 [00:29<00:04, 17.08it/s]Benchmarking:  68%|██████▊   | 175/256 [00:29<00:04, 17.48it/s]Benchmarking:  69%|██████▉   | 177/256 [00:29<00:04, 17.23it/s]Benchmarking:  70%|███████   | 180/256 [00:29<00:04, 17.51it/s]Benchmarking:  71%|███████▏  | 183/256 [00:29<00:03, 19.69it/s]Benchmarking:  73%|███████▎  | 186/256 [00:30<00:03, 17.75it/s]Benchmarking:  74%|███████▍  | 190/256 [00:30<00:03, 18.55it/s]Benchmarking:  75%|███████▌  | 192/256 [00:30<00:04, 14.28it/s]Benchmarking:  76%|███████▌  | 194/256 [00:35<00:41,  1.48it/s]Benchmarking:  77%|███████▋  | 196/256 [00:36<00:32,  1.85it/s]Benchmarking:  78%|███████▊  | 199/256 [00:36<00:20,  2.72it/s]Benchmarking:  79%|███████▊  | 201/256 [00:36<00:17,  3.19it/s]Benchmarking:  80%|████████  | 206/256 [00:36<00:08,  5.60it/s]Benchmarking:  81%|████████▏ | 208/256 [00:36<00:07,  6.55it/s]Benchmarking:  82%|████████▏ | 211/256 [00:36<00:05,  8.60it/s]Benchmarking:  84%|████████▍ | 215/256 [00:37<00:03, 11.54it/s]Benchmarking:  85%|████████▌ | 218/256 [00:37<00:02, 13.28it/s]Benchmarking:  86%|████████▋ | 221/256 [00:37<00:02, 15.38it/s]Benchmarking:  88%|████████▊ | 224/256 [00:37<00:01, 17.78it/s]Benchmarking:  89%|████████▉ | 228/256 [00:37<00:01, 21.90it/s]Benchmarking:  91%|█████████ | 232/256 [00:37<00:00, 25.29it/s]Benchmarking:  92%|█████████▏| 236/256 [00:37<00:00, 23.65it/s]Benchmarking:  94%|█████████▍| 240/256 [00:37<00:00, 25.64it/s]Benchmarking:  96%|█████████▌| 245/256 [00:38<00:00, 30.46it/s]Benchmarking:  98%|█████████▊| 252/256 [00:38<00:00, 39.21it/s]Benchmarking: 100%|██████████| 256/256 [00:38<00:00,  6.69it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          256       
+Successful requests:                     256       
+Failed requests:                         0         
+Benchmark duration (s):                  38.28     
+Total input tokens:                      130765    
+Total generated tokens:                  131540    
+Request throughput (req/s):              6.69      
+Output token throughput (tok/s):         3436.42   
+Total Token throughput (tok/s):          6852.59   
+User throughput (tok/s):                 55.26     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          197.68    
+Median TTFT (ms):                        85.89     
+Std Dev TTFT (ms):                       229.52    
+P50 TTFT (ms):                           85.89     
+P90 TTFT (ms):                           637.49    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          17.80     
+Median TPOT (ms):                        18.04     
+Std Dev TPOT (ms):                       0.83      
+P50 TPOT (ms):                           18.04     
+P90 TPOT (ms):                           18.57     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           17.81     
+Median ITL (ms):                         16.73     
+Std Dev ITL (ms):                        6.85      
+P50 ITL (ms):                            16.73     
+P90 ITL (ms):                            19.38     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          9328.88   
+Median E2EL (ms):                        9277.84   
+Std Dev E2EL (ms):                       769.85    
+P50 E2EL (ms):                           9277.84   
+P90 E2EL (ms):                           10357.24  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=64, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=256, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c64_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0435 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 64
+Benchmarking:   0%|          | 0/256 [00:00<?, ?it/s]Benchmarking:   0%|          | 1/256 [00:08<35:20,  8.31s/it]Benchmarking:   2%|▏         | 6/256 [00:08<04:21,  1.05s/it]Benchmarking:   4%|▎         | 9/256 [00:08<02:34,  1.60it/s]Benchmarking:   4%|▍         | 11/256 [00:08<01:53,  2.16it/s]Benchmarking:   6%|▋         | 16/256 [00:08<00:56,  4.21it/s]Benchmarking:   7%|▋         | 19/256 [00:09<00:42,  5.60it/s]Benchmarking:   9%|▊         | 22/256 [00:09<00:33,  6.99it/s]Benchmarking:  10%|▉         | 25/256 [00:09<00:26,  8.86it/s]Benchmarking:  11%|█▏        | 29/256 [00:09<00:19, 11.86it/s]Benchmarking:  12%|█▎        | 32/256 [00:09<00:16, 13.20it/s]Benchmarking:  14%|█▎        | 35/256 [00:09<00:15, 14.43it/s]Benchmarking:  16%|█▌        | 40/256 [00:09<00:10, 19.72it/s]Benchmarking:  17%|█▋        | 44/256 [00:10<00:09, 22.95it/s]Benchmarking:  19%|█▉        | 48/256 [00:10<00:08, 24.81it/s]Benchmarking:  20%|██        | 52/256 [00:10<00:07, 26.78it/s]Benchmarking:  22%|██▏       | 56/256 [00:10<00:08, 23.54it/s]Benchmarking:  23%|██▎       | 59/256 [00:10<00:08, 24.14it/s]Benchmarking:  25%|██▍       | 63/256 [00:10<00:08, 23.06it/s]Benchmarking:  26%|██▌       | 66/256 [00:17<01:49,  1.74it/s]Benchmarking:  27%|██▋       | 68/256 [00:17<01:32,  2.03it/s]Benchmarking:  27%|██▋       | 70/256 [00:17<01:15,  2.48it/s]Benchmarking:  28%|██▊       | 72/256 [00:17<01:00,  3.04it/s]Benchmarking:  29%|██▉       | 75/256 [00:17<00:41,  4.33it/s]Benchmarking:  30%|███       | 77/256 [00:18<00:33,  5.34it/s]Benchmarking:  31%|███       | 79/256 [00:18<00:28,  6.11it/s]Benchmarking:  32%|███▏      | 81/256 [00:18<00:23,  7.34it/s]Benchmarking:  33%|███▎      | 84/256 [00:18<00:17,  9.92it/s]Benchmarking:  34%|███▎      | 86/256 [00:18<00:15, 11.12it/s]Benchmarking:  36%|███▌      | 92/256 [00:18<00:08, 18.49it/s]Benchmarking:  37%|███▋      | 95/256 [00:18<00:07, 20.49it/s]Benchmarking:  39%|███▊      | 99/256 [00:18<00:07, 21.72it/s]Benchmarking:  40%|███▉      | 102/256 [00:19<00:07, 20.93it/s]Benchmarking:  41%|████      | 105/256 [00:19<00:07, 20.56it/s]Benchmarking:  42%|████▏     | 108/256 [00:19<00:09, 15.90it/s]Benchmarking:  45%|████▍     | 115/256 [00:19<00:05, 24.28it/s]Benchmarking:  46%|████▌     | 118/256 [00:19<00:06, 20.04it/s]Benchmarking:  47%|████▋     | 121/256 [00:20<00:06, 21.39it/s]Benchmarking:  48%|████▊     | 124/256 [00:20<00:07, 18.36it/s]Benchmarking:  50%|████▉     | 127/256 [00:20<00:10, 12.74it/s]Benchmarking:  50%|█████     | 129/256 [00:26<01:21,  1.55it/s]Benchmarking:  51%|█████     | 131/256 [00:26<01:07,  1.86it/s]Benchmarking:  52%|█████▏    | 133/256 [00:27<00:54,  2.25it/s]Benchmarking:  53%|█████▎    | 135/256 [00:27<00:41,  2.92it/s]Benchmarking:  54%|█████▎    | 137/256 [00:27<00:31,  3.73it/s]Benchmarking:  54%|█████▍    | 139/256 [00:27<00:27,  4.20it/s]Benchmarking:  55%|█████▌    | 142/256 [00:27<00:18,  6.06it/s]Benchmarking:  56%|█████▋    | 144/256 [00:27<00:15,  7.27it/s]Benchmarking:  57%|█████▋    | 146/256 [00:28<00:13,  8.10it/s]Benchmarking:  58%|█████▊    | 148/256 [00:28<00:11,  9.69it/s]Benchmarking:  59%|█████▉    | 152/256 [00:28<00:07, 13.45it/s]Benchmarking:  61%|██████▏   | 157/256 [00:28<00:05, 18.03it/s]Benchmarking:  63%|██████▎   | 161/256 [00:28<00:04, 21.40it/s]Benchmarking:  64%|██████▍   | 164/256 [00:28<00:04, 20.18it/s]Benchmarking:  65%|██████▌   | 167/256 [00:28<00:04, 21.82it/s]Benchmarking:  66%|██████▋   | 170/256 [00:29<00:04, 19.39it/s]Benchmarking:  68%|██████▊   | 173/256 [00:29<00:04, 18.55it/s]Benchmarking:  69%|██████▉   | 176/256 [00:29<00:04, 18.85it/s]Benchmarking:  70%|██████▉   | 179/256 [00:29<00:04, 17.70it/s]Benchmarking:  71%|███████   | 181/256 [00:29<00:04, 16.56it/s]Benchmarking:  72%|███████▏  | 184/256 [00:29<00:04, 17.68it/s]Benchmarking:  73%|███████▎  | 186/256 [00:30<00:04, 14.86it/s]Benchmarking:  74%|███████▍  | 189/256 [00:30<00:03, 17.01it/s]Benchmarking:  75%|███████▍  | 191/256 [00:30<00:05, 12.65it/s]Benchmarking:  75%|███████▌  | 193/256 [00:35<00:45,  1.38it/s]Benchmarking:  76%|███████▌  | 195/256 [00:35<00:34,  1.75it/s]Benchmarking:  77%|███████▋  | 196/256 [00:36<00:30,  1.97it/s]Benchmarking:  77%|███████▋  | 198/256 [00:36<00:21,  2.69it/s]Benchmarking:  78%|███████▊  | 199/256 [00:36<00:19,  2.98it/s]Benchmarking:  79%|███████▊  | 201/256 [00:36<00:13,  4.19it/s]Benchmarking:  80%|████████  | 205/256 [00:36<00:07,  7.10it/s]Benchmarking:  83%|████████▎ | 212/256 [00:36<00:03, 14.02it/s]Benchmarking:  85%|████████▌ | 218/256 [00:36<00:01, 20.29it/s]Benchmarking:  87%|████████▋ | 222/256 [00:37<00:01, 18.84it/s]Benchmarking:  89%|████████▉ | 228/256 [00:37<00:01, 24.51it/s]Benchmarking:  91%|█████████ | 232/256 [00:37<00:00, 24.91it/s]Benchmarking:  92%|█████████▏| 236/256 [00:37<00:00, 25.35it/s]Benchmarking:  95%|█████████▍| 242/256 [00:37<00:00, 30.36it/s]Benchmarking:  96%|█████████▋| 247/256 [00:37<00:00, 33.96it/s]Benchmarking:  98%|█████████▊| 251/256 [00:38<00:00, 33.44it/s]Benchmarking: 100%|█████████▉| 255/256 [00:38<00:00, 33.96it/s]Benchmarking: 100%|██████████| 256/256 [00:38<00:00,  6.70it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          256       
+Successful requests:                     256       
+Failed requests:                         0         
+Benchmark duration (s):                  38.19     
+Total input tokens:                      130541    
+Total generated tokens:                  130768    
+Request throughput (req/s):              6.70      
+Output token throughput (tok/s):         3423.85   
+Total Token throughput (tok/s):          6841.75   
+User throughput (tok/s):                 55.11     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          195.70    
+Median TTFT (ms):                        84.89     
+Std Dev TTFT (ms):                       227.59    
+P50 TTFT (ms):                           84.89     
+P90 TTFT (ms):                           634.09    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          17.86     
+Median TPOT (ms):                        18.00     
+Std Dev TPOT (ms):                       0.96      
+P50 TPOT (ms):                           18.00     
+P90 TPOT (ms):                           18.85     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           17.87     
+Median ITL (ms):                         16.92     
+Std Dev ITL (ms):                        6.73      
+P50 ITL (ms):                            16.92     
+P90 ITL (ms):                            19.49     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          9303.94   
+Median E2EL (ms):                        9275.40   
+Std Dev E2EL (ms):                       806.09    
+P50 E2EL (ms):                           9275.40   
+P90 E2EL (ms):                           10430.16  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/256 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=64, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=256, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl512_osl512_c64_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=512, random_output_len=512, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0449 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 64
+Benchmarking:   0%|          | 1/256 [00:08<35:05,  8.26s/it]Benchmarking:   1%|          | 3/256 [00:08<09:16,  2.20s/it]Benchmarking:   2%|▏         | 6/256 [00:08<03:40,  1.13it/s]Benchmarking:   4%|▍         | 10/256 [00:08<01:45,  2.33it/s]Benchmarking:   5%|▌         | 13/256 [00:08<01:09,  3.52it/s]Benchmarking:   6%|▋         | 16/256 [00:08<00:48,  5.00it/s]Benchmarking:   7%|▋         | 19/256 [00:09<00:35,  6.75it/s]Benchmarking:   9%|▉         | 23/256 [00:09<00:24,  9.44it/s]Benchmarking:  10%|█         | 26/256 [00:09<00:21, 10.81it/s]Benchmarking:  12%|█▏        | 31/256 [00:09<00:14, 15.23it/s]Benchmarking:  14%|█▍        | 36/256 [00:09<00:11, 19.50it/s]Benchmarking:  16%|█▌        | 40/256 [00:09<00:09, 22.05it/s]Benchmarking:  17%|█▋        | 44/256 [00:09<00:08, 25.24it/s]Benchmarking:  19%|█▉        | 48/256 [00:10<00:08, 25.23it/s]Benchmarking:  20%|██        | 52/256 [00:10<00:09, 21.68it/s]Benchmarking:  21%|██▏       | 55/256 [00:10<00:09, 22.00it/s]Benchmarking:  23%|██▎       | 59/256 [00:10<00:08, 22.67it/s]Benchmarking:  25%|██▌       | 64/256 [00:10<00:07, 26.88it/s]Benchmarking:  26%|██▌       | 67/256 [00:17<01:39,  1.89it/s]Benchmarking:  27%|██▋       | 70/256 [00:17<01:19,  2.34it/s]Benchmarking:  28%|██▊       | 72/256 [00:17<01:08,  2.69it/s]Benchmarking:  29%|██▉       | 75/256 [00:17<00:50,  3.61it/s]Benchmarking:  30%|███       | 77/256 [00:18<00:44,  4.06it/s]Benchmarking:  31%|███▏      | 80/256 [00:18<00:32,  5.46it/s]Benchmarking:  33%|███▎      | 84/256 [00:18<00:21,  8.00it/s]Benchmarking:  34%|███▍      | 87/256 [00:18<00:18,  9.18it/s]Benchmarking:  35%|███▌      | 90/256 [00:18<00:14, 11.10it/s]Benchmarking:  36%|███▋      | 93/256 [00:18<00:12, 12.97it/s]Benchmarking:  38%|███▊      | 96/256 [00:19<00:10, 14.65it/s]Benchmarking:  40%|███▉      | 102/256 [00:19<00:07, 21.83it/s]Benchmarking:  41%|████▏     | 106/256 [00:19<00:06, 23.08it/s]Benchmarking:  43%|████▎     | 111/256 [00:19<00:05, 25.89it/s]Benchmarking:  45%|████▍     | 115/256 [00:19<00:05, 25.20it/s]Benchmarking:  46%|████▌     | 118/256 [00:19<00:05, 25.19it/s]Benchmarking:  47%|████▋     | 121/256 [00:20<00:07, 19.19it/s]Benchmarking:  48%|████▊     | 124/256 [00:20<00:07, 17.45it/s]Benchmarking:  49%|████▉     | 126/256 [00:20<00:08, 15.57it/s]Benchmarking:  50%|█████     | 128/256 [00:20<00:08, 14.51it/s]Benchmarking:  51%|█████     | 130/256 [00:26<01:31,  1.38it/s]Benchmarking:  52%|█████▏    | 132/256 [00:26<01:11,  1.74it/s]Benchmarking:  52%|█████▏    | 134/256 [00:26<00:53,  2.28it/s]Benchmarking:  53%|█████▎    | 136/256 [00:26<00:42,  2.82it/s]Benchmarking:  54%|█████▍    | 138/256 [00:27<00:35,  3.32it/s]Benchmarking:  54%|█████▍    | 139/256 [00:27<00:31,  3.68it/s]Benchmarking:  55%|█████▌    | 141/256 [00:27<00:23,  4.94it/s]Benchmarking:  57%|█████▋    | 145/256 [00:27<00:13,  8.16it/s]Benchmarking:  58%|█████▊    | 148/256 [00:27<00:11,  9.54it/s]Benchmarking:  60%|██████    | 154/256 [00:27<00:06, 16.08it/s]Benchmarking:  61%|██████▏   | 157/256 [00:28<00:06, 16.13it/s]Benchmarking:  62%|██████▎   | 160/256 [00:28<00:05, 16.46it/s]Benchmarking:  64%|██████▎   | 163/256 [00:28<00:04, 18.64it/s]Benchmarking:  65%|██████▌   | 167/256 [00:28<00:04, 22.08it/s]Benchmarking:  66%|██████▋   | 170/256 [00:28<00:03, 22.54it/s]Benchmarking:  68%|██████▊   | 174/256 [00:28<00:03, 21.47it/s]Benchmarking:  70%|██████▉   | 178/256 [00:28<00:03, 25.29it/s]Benchmarking:  71%|███████   | 181/256 [00:29<00:03, 21.18it/s]Benchmarking:  72%|███████▏  | 184/256 [00:29<00:03, 22.29it/s]Benchmarking:  73%|███████▎  | 187/256 [00:29<00:03, 19.93it/s]Benchmarking:  74%|███████▍  | 190/256 [00:29<00:05, 12.88it/s]Benchmarking:  75%|███████▌  | 192/256 [00:30<00:06, 10.38it/s]Benchmarking:  76%|███████▌  | 194/256 [00:34<00:39,  1.58it/s]Benchmarking:  76%|███████▌  | 195/256 [00:35<00:34,  1.77it/s]Benchmarking:  77%|███████▋  | 196/256 [00:35<00:31,  1.91it/s]Benchmarking:  77%|███████▋  | 198/256 [00:35<00:22,  2.52it/s]Benchmarking:  79%|███████▊  | 201/256 [00:35<00:14,  3.69it/s]Benchmarking:  80%|████████  | 206/256 [00:36<00:07,  6.66it/s]Benchmarking:  82%|████████▏ | 209/256 [00:36<00:05,  8.36it/s]Benchmarking:  82%|████████▏ | 211/256 [00:36<00:04,  9.52it/s]Benchmarking:  83%|████████▎ | 213/256 [00:36<00:03, 10.82it/s]Benchmarking:  85%|████████▍ | 217/256 [00:36<00:02, 15.38it/s]Benchmarking:  87%|████████▋ | 222/256 [00:36<00:01, 20.88it/s]Benchmarking:  89%|████████▊ | 227/256 [00:36<00:01, 25.72it/s]Benchmarking:  90%|█████████ | 231/256 [00:36<00:00, 26.77it/s]Benchmarking:  92%|█████████▏| 236/256 [00:37<00:00, 31.85it/s]Benchmarking:  94%|█████████▍| 240/256 [00:37<00:00, 31.77it/s]Benchmarking:  95%|█████████▌| 244/256 [00:37<00:00, 32.80it/s]Benchmarking:  97%|█████████▋| 248/256 [00:37<00:00, 27.68it/s]Benchmarking:  99%|█████████▉| 253/256 [00:37<00:00, 31.21it/s]Benchmarking: 100%|██████████| 256/256 [00:37<00:00,  6.77it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          256       
+Successful requests:                     256       
+Failed requests:                         0         
+Benchmark duration (s):                  37.84     
+Total input tokens:                      130300    
+Total generated tokens:                  130636    
+Request throughput (req/s):              6.77      
+Output token throughput (tok/s):         3452.45   
+Total Token throughput (tok/s):          6896.02   
+User throughput (tok/s):                 55.83     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          194.56    
+Median TTFT (ms):                        86.36     
+Std Dev TTFT (ms):                       226.94    
+P50 TTFT (ms):                           86.36     
+P90 TTFT (ms):                           635.29    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          17.62     
+Median TPOT (ms):                        17.90     
+Std Dev TPOT (ms):                       0.87      
+P50 TPOT (ms):                           17.90     
+P90 TPOT (ms):                           18.38     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           17.62     
+Median ITL (ms):                         16.63     
+Std Dev ITL (ms):                        6.79      
+P50 ITL (ms):                            16.63     
+P90 ITL (ms):                            19.04     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          9169.27   
+Median E2EL (ms):                        9126.81   
+Std Dev E2EL (ms):                       730.72    
+P50 E2EL (ms):                           9126.81   
+P90 E2EL (ms):                           10211.67  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/8 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=2, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=8, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl32768_osl1024_c2_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=32768, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0797 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 2
+Benchmarking:  12%|█▎        | 1/8 [00:21<02:27, 21.03s/it]Benchmarking:  25%|██▌       | 2/8 [00:27<01:14, 12.47s/it]Benchmarking:  38%|███▊      | 3/8 [00:46<01:17, 15.50s/it]Benchmarking:  50%|█████     | 4/8 [00:56<00:52, 13.23s/it]Benchmarking:  62%|██████▎   | 5/8 [01:06<00:36, 12.04s/it]Benchmarking:  75%|███████▌  | 6/8 [01:32<00:34, 17.02s/it]Benchmarking:  88%|████████▊ | 7/8 [01:38<00:13, 13.30s/it]Benchmarking: 100%|██████████| 8/8 [01:49<00:00, 12.48s/it]Benchmarking: 100%|██████████| 8/8 [01:49<00:00, 13.67s/it]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          8         
+Successful requests:                     8         
+Failed requests:                         0         
+Benchmark duration (s):                  109.34    
+Total input tokens:                      261016    
+Total generated tokens:                  8038      
+Request throughput (req/s):              0.07      
+Output token throughput (tok/s):         73.51     
+Total Token throughput (tok/s):          2460.73   
+User throughput (tok/s):                 41.18     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          5454.53   
+Median TTFT (ms):                        3932.43   
+Std Dev TTFT (ms):                       4044.42   
+P50 TTFT (ms):                           3932.43   
+P90 TTFT (ms):                           10318.18  
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          20.43     
+Median TPOT (ms):                        22.82     
+Std Dev TPOT (ms):                       4.53      
+P50 TPOT (ms):                           22.82     
+P90 TPOT (ms):                           24.22     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           20.46     
+Median ITL (ms):                         18.71     
+Std Dev ITL (ms):                        55.73     
+P50 ITL (ms):                            18.71     
+P90 ITL (ms):                            19.79     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          25993.66  
+Median E2EL (ms):                        26547.95  
+Std Dev E2EL (ms):                       6330.71   
+P50 E2EL (ms):                           26547.95  
+P90 E2EL (ms):                           33599.76  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=2, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=8, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl32768_osl1024_c2_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=32768, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0782 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 2
+Benchmarking:   0%|          | 0/8 [00:00<?, ?it/s]Benchmarking:  12%|█▎        | 1/8 [00:22<02:38, 22.69s/it]Benchmarking:  25%|██▌       | 2/8 [00:29<01:21, 13.51s/it]Benchmarking:  38%|███▊      | 3/8 [00:49<01:21, 16.37s/it]Benchmarking:  50%|█████     | 4/8 [00:58<00:53, 13.40s/it]Benchmarking:  62%|██████▎   | 5/8 [01:17<00:46, 15.38s/it]Benchmarking:  75%|███████▌  | 6/8 [01:28<00:28, 14.04s/it]Benchmarking:  88%|████████▊ | 7/8 [01:47<00:15, 15.60s/it]Benchmarking: 100%|██████████| 8/8 [01:51<00:00, 11.85s/it]Benchmarking: 100%|██████████| 8/8 [01:51<00:00, 13.92s/it]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          8         
+Successful requests:                     8         
+Failed requests:                         0         
+Benchmark duration (s):                  111.34    
+Total input tokens:                      271316    
+Total generated tokens:                  8284      
+Request throughput (req/s):              0.07      
+Output token throughput (tok/s):         74.40     
+Total Token throughput (tok/s):          2511.25   
+User throughput (tok/s):                 38.18     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          4426.07   
+Median TTFT (ms):                        4487.13   
+Std Dev TTFT (ms):                       302.02    
+P50 TTFT (ms):                           4487.13   
+P90 TTFT (ms):                           4635.89   
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          22.13     
+Median TPOT (ms):                        23.22     
+Std Dev TPOT (ms):                       2.33      
+P50 TPOT (ms):                           23.22     
+P90 TPOT (ms):                           23.78     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           22.17     
+Median ITL (ms):                         19.44     
+Std Dev ITL (ms):                        55.99     
+P50 ITL (ms):                            19.44     
+P90 ITL (ms):                            19.94     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          27358.75  
+Median E2EL (ms):                        28178.67  
+Std Dev E2EL (ms):                       2946.95   
+P50 E2EL (ms):                           28178.67  
+P90 E2EL (ms):                           30280.03  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/8 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=2, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=8, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl32768_osl1024_c2_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=32768, random_output_len=1024, random_range_ratio=0.1, random_prefix_len=0, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0791 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 2
+Benchmarking:  12%|█▎        | 1/8 [00:25<02:56, 25.16s/it]Benchmarking:  25%|██▌       | 2/8 [00:28<01:15, 12.54s/it]Benchmarking:  38%|███▊      | 3/8 [00:52<01:27, 17.48s/it]Benchmarking:  50%|█████     | 4/8 [00:57<00:51, 12.83s/it]Benchmarking:  62%|██████▎   | 5/8 [01:20<00:49, 16.38s/it]Benchmarking:  75%|███████▌  | 6/8 [01:25<00:25, 12.50s/it]Benchmarking:  88%|████████▊ | 7/8 [01:47<00:15, 15.69s/it]Benchmarking: 100%|██████████| 8/8 [01:47<00:00, 13.49s/it]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          8         
+Successful requests:                     8         
+Failed requests:                         0         
+Benchmark duration (s):                  107.94    
+Total input tokens:                      259129    
+Total generated tokens:                  8562      
+Request throughput (req/s):              0.07      
+Output token throughput (tok/s):         79.32     
+Total Token throughput (tok/s):          2480.01   
+User throughput (tok/s):                 39.86     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          3924.45   
+Median TTFT (ms):                        3824.04   
+Std Dev TTFT (ms):                       388.31    
+P50 TTFT (ms):                           3824.04   
+P90 TTFT (ms):                           4443.81   
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          21.54     
+Median TPOT (ms):                        22.20     
+Std Dev TPOT (ms):                       1.40      
+P50 TPOT (ms):                           22.20     
+P90 TPOT (ms):                           22.74     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           21.55     
+Median ITL (ms):                         18.85     
+Std Dev ITL (ms):                        51.31     
+P50 ITL (ms):                            18.85     
+P90 ITL (ms):                            19.67     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          26971.99  
+Median E2EL (ms):                        27447.19  
+Std Dev E2EL (ms):                       2093.25   
+P50 E2EL (ms):                           27447.19  
+P90 E2EL (ms):                           28921.34  
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=1, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl256_osl256_c32_prefix1536_r1.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=256, random_output_len=256, random_range_ratio=0.1, random_prefix_len=1536, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0595 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:02<05:28,  2.58s/it]Benchmarking:   2%|▏         | 3/128 [00:02<01:31,  1.37it/s]Benchmarking:   6%|▋         | 8/128 [00:02<00:25,  4.63it/s]Benchmarking:  11%|█         | 14/128 [00:02<00:12,  9.39it/s]Benchmarking:  15%|█▍        | 19/128 [00:03<00:08, 13.18it/s]Benchmarking:  20%|██        | 26/128 [00:03<00:05, 20.14it/s]Benchmarking:  24%|██▍       | 31/128 [00:03<00:04, 23.49it/s]Benchmarking:  28%|██▊       | 36/128 [00:05<00:15,  6.05it/s]Benchmarking:  31%|███▏      | 40/128 [00:05<00:11,  7.58it/s]Benchmarking:  35%|███▌      | 45/128 [00:05<00:08, 10.29it/s]Benchmarking:  38%|███▊      | 49/128 [00:05<00:06, 12.70it/s]Benchmarking:  41%|████▏     | 53/128 [00:06<00:04, 15.40it/s]Benchmarking:  45%|████▍     | 57/128 [00:06<00:03, 18.27it/s]Benchmarking:  49%|████▉     | 63/128 [00:06<00:02, 23.03it/s]Benchmarking:  52%|█████▏    | 67/128 [00:08<00:10,  5.91it/s]Benchmarking:  55%|█████▍    | 70/128 [00:08<00:08,  7.11it/s]Benchmarking:  58%|█████▊    | 74/128 [00:08<00:05,  9.24it/s]Benchmarking:  62%|██████▎   | 80/128 [00:08<00:03, 13.37it/s]Benchmarking:  66%|██████▌   | 84/128 [00:08<00:02, 15.77it/s]Benchmarking:  69%|██████▉   | 88/128 [00:09<00:02, 18.89it/s]Benchmarking:  72%|███████▏  | 92/128 [00:09<00:01, 20.42it/s]Benchmarking:  75%|███████▌  | 96/128 [00:09<00:01, 19.56it/s]Benchmarking:  77%|███████▋  | 99/128 [00:11<00:05,  5.51it/s]Benchmarking:  80%|████████  | 103/128 [00:11<00:03,  7.25it/s]Benchmarking:  83%|████████▎ | 106/128 [00:11<00:02,  8.81it/s]Benchmarking:  94%|█████████▍| 120/128 [00:11<00:00, 20.64it/s]Benchmarking:  98%|█████████▊| 125/128 [00:11<00:00, 23.76it/s]Benchmarking: 100%|██████████| 128/128 [00:11<00:00, 10.83it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  11.82     
+Total input tokens:                      229191    
+Total generated tokens:                  32915     
+Request throughput (req/s):              10.83     
+Output token throughput (tok/s):         2784.24   
+Total Token throughput (tok/s):          22171.24  
+User throughput (tok/s):                 89.79     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          107.53    
+Median TTFT (ms):                        61.54     
+Std Dev TTFT (ms):                       97.60     
+P50 TTFT (ms):                           61.54     
+P90 TTFT (ms):                           334.20    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          10.79     
+Median TPOT (ms):                        10.89     
+Std Dev TPOT (ms):                       0.54      
+P50 TPOT (ms):                           10.89     
+P90 TPOT (ms):                           11.32     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           10.80     
+Median ITL (ms):                         9.83      
+Std Dev ITL (ms):                        4.49      
+P50 ITL (ms):                            9.83      
+P90 ITL (ms):                            13.56     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          2874.41   
+Median E2EL (ms):                        2874.85   
+Std Dev E2EL (ms):                       247.58    
+P50 E2EL (ms):                           2874.85   
+P90 E2EL (ms):                           3193.77   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=2, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl256_osl256_c32_prefix1536_r2.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=256, random_output_len=256, random_range_ratio=0.1, random_prefix_len=1536, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0627 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:02<05:25,  2.56s/it]Benchmarking:   3%|▎         | 4/128 [00:02<01:03,  1.94it/s]Benchmarking:   6%|▋         | 8/128 [00:02<00:26,  4.54it/s]Benchmarking:   9%|▊         | 11/128 [00:02<00:17,  6.75it/s]Benchmarking:  12%|█▎        | 16/128 [00:03<00:09, 11.47it/s]Benchmarking:  16%|█▋        | 21/128 [00:03<00:06, 16.50it/s]Benchmarking:  22%|██▏       | 28/128 [00:03<00:04, 23.54it/s]Benchmarking:  26%|██▌       | 33/128 [00:05<00:14,  6.48it/s]Benchmarking:  28%|██▊       | 36/128 [00:05<00:12,  7.34it/s]Benchmarking:  31%|███▏      | 40/128 [00:05<00:09,  9.48it/s]Benchmarking:  34%|███▎      | 43/128 [00:05<00:07, 11.25it/s]Benchmarking:  36%|███▌      | 46/128 [00:05<00:06, 13.29it/s]Benchmarking:  39%|███▉      | 50/128 [00:05<00:04, 16.58it/s]Benchmarking:  43%|████▎     | 55/128 [00:06<00:03, 19.71it/s]Benchmarking:  47%|████▋     | 60/128 [00:06<00:02, 22.93it/s]Benchmarking:  51%|█████     | 65/128 [00:08<00:09,  6.64it/s]Benchmarking:  53%|█████▎    | 68/128 [00:08<00:07,  8.00it/s]Benchmarking:  55%|█████▌    | 71/128 [00:08<00:06,  9.38it/s]Benchmarking:  59%|█████▉    | 76/128 [00:08<00:04, 12.47it/s]Benchmarking:  62%|██████▏   | 79/128 [00:08<00:03, 14.21it/s]Benchmarking:  64%|██████▍   | 82/128 [00:08<00:02, 15.45it/s]Benchmarking:  68%|██████▊   | 87/128 [00:08<00:01, 20.77it/s]Benchmarking:  71%|███████   | 91/128 [00:08<00:01, 22.68it/s]Benchmarking:  74%|███████▍  | 95/128 [00:09<00:01, 21.63it/s]Benchmarking:  77%|███████▋  | 98/128 [00:10<00:05,  5.75it/s]Benchmarking:  80%|███████▉  | 102/128 [00:11<00:03,  7.76it/s]Benchmarking:  82%|████████▏ | 105/128 [00:11<00:02,  9.34it/s]Benchmarking:  87%|████████▋ | 111/128 [00:11<00:01, 13.63it/s]Benchmarking:  91%|█████████▏| 117/128 [00:11<00:00, 18.78it/s]Benchmarking:  98%|█████████▊| 125/128 [00:11<00:00, 27.52it/s]Benchmarking: 100%|██████████| 128/128 [00:11<00:00, 11.04it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  11.59     
+Total input tokens:                      229211    
+Total generated tokens:                  32983     
+Request throughput (req/s):              11.04     
+Output token throughput (tok/s):         2845.16   
+Total Token throughput (tok/s):          22617.21  
+User throughput (tok/s):                 91.56     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          103.85    
+Median TTFT (ms):                        56.76     
+Std Dev TTFT (ms):                       95.25     
+P50 TTFT (ms):                           56.76     
+P90 TTFT (ms):                           324.23    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          10.59     
+Median TPOT (ms):                        10.76     
+Std Dev TPOT (ms):                       0.52      
+P50 TPOT (ms):                           10.76     
+P90 TPOT (ms):                           11.08     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           10.60     
+Median ITL (ms):                         9.71      
+Std Dev ITL (ms):                        4.27      
+P50 ITL (ms):                            9.71      
+P90 ITL (ms):                            13.63     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          2824.20   
+Median E2EL (ms):                        2830.98   
+Std Dev E2EL (ms):                       237.47    
+P50 E2EL (ms):                           2830.98   
+P90 E2EL (ms):                           3123.55   
+==================================================
+Skipping import of cpp extensions due to incompatible torch version 2.14.0a0+b2c75dd062.nv26.09 for torchao version 0.15.0             Please see https://github.com/pytorch/ao/issues/2919 for more info
+[TensorRT-LLM] TensorRT LLM version: 1.3.0
+/usr/local/lib/python3.12/dist-packages/tensorrt_llm/serve/openai_protocol.py:220: UserWarning: Field name "schema" in "ResponseFormat" shadows an attribute in parent "OpenAIBaseModel"
+  class ResponseFormat(OpenAIBaseModel):
+Benchmarking:   0%|          | 0/128 [00:00<?, ?it/s]Namespace(backend='openai', base_url=None, host='127.0.0.1', port=8000, endpoint='/v1/completions', dataset_name='random', dataset_path=None, download_path=None, download_timeout=180, max_concurrency=32, model='/workspace/work/models/qwen3-0.6b-fp8', tokenizer=None, use_beam_search=False, num_prompts=128, logprobs=None, request_rate=inf, burstiness=1.0, non_streaming=False, seed=3, trust_remote_code=False, custom_tokenizer=None, disable_tqdm=False, profile=False, save_result=True, save_detailed=False, metadata=None, result_dir='/workspace/work/results/bench/qwen3-0.6b-fp8/vllm', result_filename='serve_fp8_isl256_osl256_c32_prefix1536_r3.json', ignore_eos=True, percentile_metrics='ttft,tpot,itl,e2el', metric_percentiles='50,90', goodput=None, sonnet_input_len=550, sonnet_output_len=150, sonnet_prefix_len=200, sharegpt_output_len=None, random_input_len=256, random_output_len=256, random_range_ratio=0.1, random_prefix_len=1536, random_ids=True, tokenize_on_client=False, random_image_width=512, random_image_height=512, random_image_size=512, random_num_images=1, hf_subset=None, hf_split=None, hf_output_len=None, trtllm_custom_output_len=None, top_p=None, top_k=None, min_p=None, temperature=None, tokenizer_mode='auto', served_model_name=None, lora_modules=None, no_test_input=False, save_request_time_breakdown=None)
+RandomDataset.sample() started...
+RandomDataset.sample() completed in 0.0614 seconds
+Starting initial single prompt test run...
+Initial test run completed. Starting main benchmark run...
+Traffic request rate: inf
+Burstiness factor: 1.0 (Poisson process)
+Maximum request concurrency: 32
+Benchmarking:   1%|          | 1/128 [00:02<05:30,  2.60s/it]Benchmarking:   5%|▌         | 7/128 [00:02<00:35,  3.44it/s]Benchmarking:   9%|▉         | 12/128 [00:02<00:17,  6.50it/s]Benchmarking:  16%|█▌        | 20/128 [00:03<00:08, 12.07it/s]Benchmarking:  19%|█▉        | 24/128 [00:03<00:07, 14.67it/s]Benchmarking:  23%|██▎       | 30/128 [00:03<00:04, 19.94it/s]Benchmarking:  27%|██▋       | 35/128 [00:05<00:15,  6.10it/s]Benchmarking:  30%|██▉       | 38/128 [00:05<00:12,  7.00it/s]Benchmarking:  34%|███▍      | 44/128 [00:05<00:08, 10.20it/s]Benchmarking:  38%|███▊      | 48/128 [00:05<00:06, 12.43it/s]Benchmarking:  41%|████      | 52/128 [00:05<00:05, 14.70it/s]Benchmarking:  46%|████▌     | 59/128 [00:06<00:03, 21.29it/s]Benchmarking:  49%|████▉     | 63/128 [00:06<00:02, 21.79it/s]Benchmarking:  52%|█████▏    | 67/128 [00:08<00:10,  6.06it/s]Benchmarking:  55%|█████▍    | 70/128 [00:08<00:08,  7.10it/s]Benchmarking:  57%|█████▋    | 73/128 [00:08<00:06,  8.49it/s]Benchmarking:  61%|██████    | 78/128 [00:08<00:04, 12.13it/s]Benchmarking:  66%|██████▌   | 84/128 [00:08<00:02, 17.20it/s]Benchmarking:  70%|██████▉   | 89/128 [00:08<00:01, 20.44it/s]Benchmarking:  73%|███████▎  | 93/128 [00:09<00:01, 21.72it/s]Benchmarking:  76%|███████▌  | 97/128 [00:11<00:05,  5.98it/s]Benchmarking:  78%|███████▊  | 100/128 [00:11<00:03,  7.18it/s]Benchmarking:  83%|████████▎ | 106/128 [00:11<00:02, 10.80it/s]Benchmarking:  86%|████████▌ | 110/128 [00:11<00:01, 13.13it/s]Benchmarking:  95%|█████████▍| 121/128 [00:11<00:00, 24.01it/s]Benchmarking:  99%|█████████▉| 127/128 [00:11<00:00, 26.90it/s]Benchmarking: 100%|██████████| 128/128 [00:11<00:00, 10.96it/s]
+Total failed requests: 0
+============ Serving Benchmark Result ============
+Total requests:                          128       
+Successful requests:                     128       
+Failed requests:                         0         
+Benchmark duration (s):                  11.68     
+Total input tokens:                      229260    
+Total generated tokens:                  32501     
+Request throughput (req/s):              10.96     
+Output token throughput (tok/s):         2783.40   
+Total Token throughput (tok/s):          22417.36  
+User throughput (tok/s):                 89.59     
+---------------Time to First Token----------------
+Mean TTFT (ms):                          109.21    
+Median TTFT (ms):                        65.77     
+Std Dev TTFT (ms):                       91.24     
+P50 TTFT (ms):                           65.77     
+P90 TTFT (ms):                           223.25    
+-----Time per Output Token (excl. 1st token)------
+Mean TPOT (ms):                          10.80     
+Median TPOT (ms):                        10.89     
+Std Dev TPOT (ms):                       0.51      
+P50 TPOT (ms):                           10.89     
+P90 TPOT (ms):                           11.34     
+---------------Inter-token Latency----------------
+Mean ITL (ms):                           10.81     
+Median ITL (ms):                         9.86      
+Std Dev ITL (ms):                        4.34      
+P50 ITL (ms):                            9.86      
+P90 ITL (ms):                            13.54     
+----------------End-to-end Latency----------------
+Mean E2EL (ms):                          2842.81   
+Median E2EL (ms):                        2837.21   
+Std Dev E2EL (ms):                       229.14    
+P50 E2EL (ms):                           2837.21   
+P90 E2EL (ms):                           3154.20   
+==================================================

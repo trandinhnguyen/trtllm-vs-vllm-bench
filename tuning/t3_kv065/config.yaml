@@ -1,0 +1,5 @@
+# t3: t1 with a smaller KV share, to remove the remaining shared-memory spill
+enable_chunked_prefill: true
+max_batch_size: 64
+kv_cache_config:
+  free_gpu_memory_fraction: 0.65

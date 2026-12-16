@@ -1,0 +1,6 @@
+# t2: t1 + send 8 tokens per streamed message (less CPU/HTTP work per token)
+enable_chunked_prefill: true
+max_batch_size: 64
+stream_interval: 8
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75

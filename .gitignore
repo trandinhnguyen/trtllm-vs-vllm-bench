@@ -1,0 +1,7 @@
+# Model checkpoints are large: create them with quantize/quantize.sh
+models/*
+!models/.gitkeep
+third_party/
+# Benchmark runtime files
+results/**/.sampling
+__pycache__/

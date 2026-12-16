@@ -1,0 +1,4 @@
+kv_cache_tokens=57664
+peak_shared_mib=282
+peak_dedicated_mib=7423
+mem_samples=288

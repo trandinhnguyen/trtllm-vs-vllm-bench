@@ -1,0 +1,16 @@
+READY trtllm qwen3-1.7b-fp8 kv_cache_tokens=57664
+peak_shared_mib=208
+peak_dedicated_mib=7104
+mem_samples=244
+BENCH EXIT=0 server_errors=0
+READY trtllm qwen3-1.7b-fp8 kv_cache_tokens=41344
+peak_shared_mib=751
+peak_dedicated_mib=7286
+mem_samples=107
+BENCH EXIT=0 server_errors=0
+READY trtllm qwen3-0.6b-fp8 kv_cache_tokens=76768
+peak_shared_mib=208
+peak_dedicated_mib=6755
+mem_samples=113
+BENCH EXIT=0 server_errors=0
+ALLDONE

@@ -1,0 +1,1 @@
+vllm serve /workspace/work/models/qwen3-0.6b-fp8 --max-num-seqs 64 --max-num-batched-tokens 8192 --enable-chunked-prefill --kv-cache-dtype fp8 --kv-cache-memory-bytes 4402184192 --gpu-memory-utilization 0.80

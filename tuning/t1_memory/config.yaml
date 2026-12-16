@@ -1,0 +1,5 @@
+# t1: stop spilling VRAM into Windows shared memory
+enable_chunked_prefill: true
+max_batch_size: 64
+kv_cache_config:
+  free_gpu_memory_fraction: 0.75

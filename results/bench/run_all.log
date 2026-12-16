@@ -1,0 +1,31 @@
+READY trtllm qwen3-0.6b-fp8 kv_cache_tokens=76768
+peak_shared_mib=285
+peak_dedicated_mib=7079
+mem_samples=263
+BENCH EXIT=0 server_errors=0
+READY vllm qwen3-0.6b-fp8 kv_cache_tokens=76736
+peak_shared_mib=311
+peak_dedicated_mib=7552
+mem_samples=197
+BENCH EXIT=0 server_errors=0
+READY trtllm qwen3-0.6b-fp8 kv_cache_tokens=76768
+peak_shared_mib=268
+peak_dedicated_mib=6856
+mem_samples=22
+BENCH EXIT=0 server_errors=0
+READY trtllm qwen3-1.7b-fp8 kv_cache_tokens=57664
+peak_shared_mib=282
+peak_dedicated_mib=7423
+mem_samples=288
+BENCH EXIT=0 server_errors=0
+READY vllm qwen3-1.7b-fp8 kv_cache_tokens=57664
+peak_shared_mib=258
+peak_dedicated_mib=7311
+mem_samples=190
+BENCH EXIT=0 server_errors=0
+READY trtllm qwen3-1.7b-fp8 kv_cache_tokens=57664
+peak_shared_mib=207
+peak_dedicated_mib=7097
+mem_samples=23
+BENCH EXIT=0 server_errors=0
+ALLDONE
