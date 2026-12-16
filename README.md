@@ -109,3 +109,7 @@ Mean of 3 runs per scenario. Full table with min–max spread, total throughput 
 **Caveats:** one GPU under WSL2; random-token prompts (no accuracy measurement); vLLM runs FP8 attention
 with an uncalibrated query scale of 1.0 because the checkpoint has none, which its log warns may affect
 accuracy; 32k scenarios have only 4–8 requests per run and vary the most.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The models (Qwen3) and the engine images (TensorRT-LLM, vLLM) keep their own licenses.
